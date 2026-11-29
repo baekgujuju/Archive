@@ -9028,7 +9028,7 @@
       "content_hash": "fde61472bb6ba52d",
       "status": "failed",
       "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-      "failed_at": "2026-11-28T01:34:30.640827+00:00"
+      "failed_at": "2026-11-29T03:01:20.066144+00:00"
     }
   },
   "reply:2111689249854779408:2111695757741047979": {
@@ -12456,8 +12456,8 @@
     "translated": [],
     "content_hash": "de48ef59fcc66de0",
     "status": "failed",
-    "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:32:22.604005+00:00"
+    "error": "Codex translation failed (exit 1); existing cache retained",
+    "failed_at": "2026-11-29T02:57:54.305608+00:00"
   },
   "2111820320956952991": {
     "paragraphs": [
@@ -13305,7 +13305,7 @@
     "content_hash": "d44a6c1d215b6cf1",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.643435+00:00"
+    "failed_at": "2026-11-29T03:01:20.068649+00:00"
   },
   "reply:2111851509533352153:2111853596195381250": {
     "paragraphs": [
@@ -13826,7 +13826,7 @@
     "content_hash": "688ac05f147f559e",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.639590+00:00"
+    "failed_at": "2026-11-29T03:01:20.064904+00:00"
   },
   "2111732766270488857": {
     "paragraphs": [
@@ -13949,7 +13949,7 @@
     "content_hash": "5d9d653a4ee2bdb8",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.643736+00:00"
+    "failed_at": "2026-11-29T03:01:20.068921+00:00"
   },
   "reply:2112550213990982051:2107130125594861722": {
     "paragraphs": [
@@ -14022,7 +14022,7 @@
     "content_hash": "d2f9e52f74f51fba",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.644057+00:00"
+    "failed_at": "2026-11-29T03:01:20.069245+00:00"
   },
   "reply:2112367388503257439:2112359426594410632": {
     "paragraphs": [
@@ -14135,7 +14135,7 @@
     "content_hash": "48ff0a2d81b4bff2",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.644634+00:00"
+    "failed_at": "2026-11-29T03:01:20.069812+00:00"
   },
   "reply:2112348661577626067:2112348668384919967": {
     "paragraphs": [
@@ -14432,7 +14432,7 @@
     "content_hash": "ea5b211ded388cba",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:32:48.474041+00:00"
+    "failed_at": "2026-11-29T02:59:32.845272+00:00"
   },
   "2112930954268615039": {
     "paragraphs": [
@@ -16076,7 +16076,7 @@
     "content_hash": "2a0f8feb9f5f722f",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.645343+00:00"
+    "failed_at": "2026-11-29T03:01:20.070467+00:00"
   },
   "reply:2113722376919842915:2113848934036918540": {
     "paragraphs": [
@@ -16248,7 +16248,7 @@
     "content_hash": "31f78eeafba73af8",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.646821+00:00"
+    "failed_at": "2026-11-29T03:01:20.071922+00:00"
   },
   "reply:2114550081005498717:2114560408829018394": {
     "paragraphs": [
@@ -16744,7 +16744,7 @@
     "content_hash": "78a3c074a476959a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.647315+00:00"
+    "failed_at": "2026-11-29T03:01:20.072410+00:00"
   },
   "reply:2116662751410233832:2116673371111051445": {
     "paragraphs": [
@@ -16770,7 +16770,7 @@
     "content_hash": "41fdda00586eb25a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.647084+00:00"
+    "failed_at": "2026-11-29T03:01:20.072178+00:00"
   },
   "reply:2116662751410233832:2112806825967927533": {
     "paragraphs": [
@@ -17099,7 +17099,7 @@
     "content_hash": "a1dc98a5f9eb16ee",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.648260+00:00"
+    "failed_at": "2026-11-29T03:01:20.073353+00:00"
   },
   "2117220957622255727": {
     "paragraphs": [
@@ -18101,7 +18101,7 @@
     "content_hash": "079d390efada9a4a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.648401+00:00"
+    "failed_at": "2026-11-29T03:01:20.073478+00:00"
   },
   "reply:2119419482321916012:2119419485191057553": {
     "paragraphs": [
@@ -18971,7 +18971,7 @@
     "content_hash": "9bae86d3c7f05e6f",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.648849+00:00"
+    "failed_at": "2026-11-29T03:01:20.073881+00:00"
   },
   "2098819745718133090": {
     "paragraphs": [
@@ -19427,7 +19427,7 @@
     "content_hash": "3bd8fd9c81efa243",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-28T01:34:30.648979+00:00"
+    "failed_at": "2026-11-29T03:01:20.074008+00:00"
   },
   "reply:2119919314497364236:2119919349234586083": {
     "paragraphs": [
@@ -19724,6 +19724,86 @@
     "status": "ok",
     "validation_version": 2,
     "translated_at": "2026-11-28T01:34:30.652070+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2074088303339491680": {
+    "paragraphs": [
+      "166 open issues. 71 contributors last week. Room for more.",
+      "Pick your issue. (https://github.com/Tracer-Cloud/opensre/?twclid=2db5d6lkajsqb9jme6smhm98mi)  https://github.com/Tracer-Cloud/opensre/?twclid=2db5d6lkajsqb9jme6smhm98mi"
+    ],
+    "translated": [
+      "166개의 열린 이슈. 지난주 71명의 기여자. 참여할 자리는 더 있습니다.",
+      "원하는 이슈를 선택하세요. (https://github.com/Tracer-Cloud/opensre/?twclid=2db5d6lkajsqb9jme6smhm98mi)  https://github.com/Tracer-Cloud/opensre/?twclid=2db5d6lkajsqb9jme6smhm98mi"
+    ],
+    "content_hash": "090e20b828386d5e",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.075428+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125660019429683219": {
+    "paragraphs": [
+      "Great selection. I almost forgot about Dr Elder and his books, I need dig them out from my bookshelf."
+    ],
+    "translated": [
+      "훌륭한 선택입니다. 엘더 박사님과 그의 책들을 잊고 있을 뻔했는데, 책장에서 다시 꺼내 봐야겠습니다."
+    ],
+    "content_hash": "4d6114671f9e5a04",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.074598+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125846459522441453": {
+    "paragraphs": [
+      "I have read them all.  Great books!"
+    ],
+    "translated": [
+      "모두 읽어봤습니다. 정말 훌륭한 책들입니다!"
+    ],
+    "content_hash": "2ccd9611e401ace0",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.075633+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125642571120595169": {
+    "paragraphs": [
+      "Great group of books."
+    ],
+    "translated": [
+      "훌륭한 책 모음이네요."
+    ],
+    "content_hash": "838eec54c4d5d885",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.075796+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125832795675336834": {
+    "paragraphs": [
+      "Stan Weinstein the OG 🙏"
+    ],
+    "translated": [
+      "Stan Weinstein, 진짜 전설(OG) 🙏"
+    ],
+    "content_hash": "2685967ef2015865",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.074247+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125778969307783199": {
+    "paragraphs": [
+      "Best Loser Wins is really really good as well, by Tom Hougaard. Have a great holiday!"
+    ],
+    "translated": [
+      "Tom Hougaard가 쓴 'Best Loser Wins'도 정말 정말 좋습니다. 즐거운 휴일 보내세요!"
+    ],
+    "content_hash": "df291a64f6b5d875",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-29T03:01:20.076092+00:00",
     "chunk": "posts-x.json"
   }
 }
