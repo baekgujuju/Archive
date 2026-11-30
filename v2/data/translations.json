@@ -9028,7 +9028,7 @@
       "content_hash": "fde61472bb6ba52d",
       "status": "failed",
       "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-      "failed_at": "2026-11-29T03:01:20.066144+00:00"
+      "failed_at": "2026-11-30T03:33:19.988655+00:00"
     }
   },
   "reply:2111689249854779408:2111695757741047979": {
@@ -12456,8 +12456,8 @@
     "translated": [],
     "content_hash": "de48ef59fcc66de0",
     "status": "failed",
-    "error": "Codex translation failed (exit 1); existing cache retained",
-    "failed_at": "2026-11-29T02:57:54.305608+00:00"
+    "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
+    "failed_at": "2026-11-30T03:31:32.984813+00:00"
   },
   "2111820320956952991": {
     "paragraphs": [
@@ -13305,7 +13305,7 @@
     "content_hash": "d44a6c1d215b6cf1",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.068649+00:00"
+    "failed_at": "2026-11-30T03:33:19.991204+00:00"
   },
   "reply:2111851509533352153:2111853596195381250": {
     "paragraphs": [
@@ -13826,7 +13826,7 @@
     "content_hash": "688ac05f147f559e",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.064904+00:00"
+    "failed_at": "2026-11-30T03:33:19.987415+00:00"
   },
   "2111732766270488857": {
     "paragraphs": [
@@ -13949,7 +13949,7 @@
     "content_hash": "5d9d653a4ee2bdb8",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.068921+00:00"
+    "failed_at": "2026-11-30T03:33:19.991480+00:00"
   },
   "reply:2112550213990982051:2107130125594861722": {
     "paragraphs": [
@@ -14022,7 +14022,7 @@
     "content_hash": "d2f9e52f74f51fba",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.069245+00:00"
+    "failed_at": "2026-11-30T03:33:19.991806+00:00"
   },
   "reply:2112367388503257439:2112359426594410632": {
     "paragraphs": [
@@ -14135,7 +14135,7 @@
     "content_hash": "48ff0a2d81b4bff2",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.069812+00:00"
+    "failed_at": "2026-11-30T03:33:19.992376+00:00"
   },
   "reply:2112348661577626067:2112348668384919967": {
     "paragraphs": [
@@ -14432,7 +14432,7 @@
     "content_hash": "ea5b211ded388cba",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T02:59:32.845272+00:00"
+    "failed_at": "2026-11-30T03:31:54.428863+00:00"
   },
   "2112930954268615039": {
     "paragraphs": [
@@ -16076,7 +16076,7 @@
     "content_hash": "2a0f8feb9f5f722f",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.070467+00:00"
+    "failed_at": "2026-11-30T03:33:19.993045+00:00"
   },
   "reply:2113722376919842915:2113848934036918540": {
     "paragraphs": [
@@ -16248,7 +16248,7 @@
     "content_hash": "31f78eeafba73af8",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.071922+00:00"
+    "failed_at": "2026-11-30T03:33:19.994555+00:00"
   },
   "reply:2114550081005498717:2114560408829018394": {
     "paragraphs": [
@@ -16744,7 +16744,7 @@
     "content_hash": "78a3c074a476959a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.072410+00:00"
+    "failed_at": "2026-11-30T03:33:19.995045+00:00"
   },
   "reply:2116662751410233832:2116673371111051445": {
     "paragraphs": [
@@ -16770,7 +16770,7 @@
     "content_hash": "41fdda00586eb25a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.072178+00:00"
+    "failed_at": "2026-11-30T03:33:19.994815+00:00"
   },
   "reply:2116662751410233832:2112806825967927533": {
     "paragraphs": [
@@ -17099,7 +17099,7 @@
     "content_hash": "a1dc98a5f9eb16ee",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.073353+00:00"
+    "failed_at": "2026-11-30T03:33:19.996007+00:00"
   },
   "2117220957622255727": {
     "paragraphs": [
@@ -18101,7 +18101,7 @@
     "content_hash": "079d390efada9a4a",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.073478+00:00"
+    "failed_at": "2026-11-30T03:33:19.996134+00:00"
   },
   "reply:2119419482321916012:2119419485191057553": {
     "paragraphs": [
@@ -18971,7 +18971,7 @@
     "content_hash": "9bae86d3c7f05e6f",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.073881+00:00"
+    "failed_at": "2026-11-30T03:33:19.996557+00:00"
   },
   "2098819745718133090": {
     "paragraphs": [
@@ -19427,7 +19427,7 @@
     "content_hash": "3bd8fd9c81efa243",
     "status": "failed",
     "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-11-29T03:01:20.074008+00:00"
+    "failed_at": "2026-11-30T03:33:19.996687+00:00"
   },
   "reply:2119919314497364236:2119919349234586083": {
     "paragraphs": [
@@ -19804,6 +19804,90 @@
     "status": "ok",
     "validation_version": 2,
     "translated_at": "2026-11-29T03:01:20.076092+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125643456873631832": {
+    "paragraphs": [
+      "Great collection. I have gone through few of it."
+    ],
+    "translated": [
+      "훌륭한 모음집입니다. 그중 몇 가지를 둘러보았습니다."
+    ],
+    "content_hash": "93e8cb47b6ed689d",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:19.996947+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125325696914383054:2125391873984303225": {
+    "paragraphs": [
+      "Do you use your main Grok Bot as your chief of staff or do you only communicate with your chief of staff?"
+    ],
+    "translated": [
+      "주 Grok Bot을 비서실장(chief of staff)으로 사용하시나요, 아니면 비서실장하고만 소통하시나요?"
+    ],
+    "content_hash": "27a0877b8c01933b",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:19.999459+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125809671676297473": {
+    "paragraphs": [
+      "Pretty much all you need will share"
+    ],
+    "translated": [
+      "필요한 거의 모든 것을 공유합니다."
+    ],
+    "content_hash": "3b31b953adf25705",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:19.997141+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125666944439472510:2125668887664751007": {
+    "paragraphs": [
+      "Save the screen as a preset so you can rerun it weekly instead of rebuilding filters."
+    ],
+    "translated": [
+      "필터를 매번 다시 설정하는 대신 매주 다시 실행할 수 있도록 화면을 프리셋으로 저장하세요."
+    ],
+    "content_hash": "03962bde2b27f02d",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:20.000288+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125093805711925687:2125093805976121572": {
+    "paragraphs": [
+      "How a college student with a 39 IQ score\nmade 60 million yen\nin sales on social media in just 4 months\nI'm revealing all the secrets and methods 👇\nhttps://t.co/3LSIguS0rb ~"
+    ],
+    "translated": [
+      "IQ 점수 39인 대학생이 단 4개월 만에 소셜 미디어에서 60 million 엔의 매출을 올린 방법\n모든 비결과 방법을 공개합니다 👇\nhttps://t.co/3LSIguS0rb ~"
+    ],
+    "content_hash": "0e68e55e449c5bf4",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:19.999998+00:00",
+    "chunk": "posts-x.json"
+  },
+  "reply:2125639134798909646:2125651070210998373": {
+    "paragraphs": [
+      "Hedge Fund Market Wizards is great - especially the interview with Jamie Mai.",
+      "\"Long volatility and convexity as a whole is utilized as a source of alpha and traditionally accepted as a form of absolute returns.\"",
+      "This reminds me of my favorite interview from the Market Wizards books:",
+      "Jamie Mai\n\"We had already seen cases where the option market assigned x.com/Ksidiii/status…"
+    ],
+    "translated": [
+      "Hedge Fund Market Wizards(헤지펀드 시장의 마법사들)는 훌륭합니다 - 특히 제이미 마이(Jamie Mai)와의 인터뷰가 좋습니다.",
+      "\"롱 변동성 및 볼록성(convexity)은 전체적으로 알파의 원천으로 활용되며 전통적으로 절대 수익의 한 형태로 받아들여집니다.\"",
+      "이것은 Market Wizards(시장의 마법사들) 책에서 제가 가장 좋아하는 인터뷰를 떠올리게 합니다:",
+      "제이미 마이\n\"우리는 이미 옵션 시장이 부여한 사례들을 본 적이 있습니다 x.com/Ksidiii/status…"
+    ],
+    "content_hash": "6875663cccdcf980",
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-11-30T03:33:19.999143+00:00",
     "chunk": "posts-x.json"
   }
 }
