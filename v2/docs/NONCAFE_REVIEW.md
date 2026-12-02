@@ -28,6 +28,6 @@
 4. 실제 iPhone Safari/물리 iPad/폴더블/카카오톡 수신은 아직 검증했다고 보고하지 않습니다. 단순 viewport 검사는 실제 기기 확인과 구분합니다.
 
 ## 번역 실행 경로
-`ARCHIVE_TRANSLATOR=auto`는 기존 로그인된 Codex CLI가 설치돼 있으면 이를 사용합니다. Muse의 최신 설치 경로 `~/workspace/.npm-global/bin/codex`를 우선하며 `ARCHIVE_CODEX_BIN`으로 지정할 수 있습니다. 모델 기본값은 사용자가 기존에 확인한 `gpt-6.1-sol`이며 `ARCHIVE_TRANSLATION_MODEL`로 설정합니다. 개인 Muse 실행 호스트의 기존 인증을 재사용하고 인증 파일을 복사하거나 GitHub Actions로 옮기지 않습니다. stdin으로 원문을 보내고 읽기 전용·일회 실행의 결과 파일만 읽습니다. 한 호출 제한120초. CLI가 없으면 기존 Gemini 설정을 사용하며 명시적인 `ARCHIVE_TRANSLATOR=gemini`도 지원합니다.
+`ARCHIVE_TRANSLATOR=auto`는 Gemini API(무료 CLI, 모델 `gemini-3.6-flash`)로 번역합니다. Gemini 실패(429 등) 시 Codex로 폴백하지 않습니다 — Codex 멤버십이 2026-11-17 종료돼 CLI를 쓸 수 없으므로(2026-12-03 제거), 실패분은 김실장 큐(`v2/hooks/.translation-kim-queue.json`)에 인계해 김실장이 직접 처리합니다. 명시적인 `ARCHIVE_TRANSLATOR=gemini`도 지원합니다. 번역 프롬프트는 날짜·수량·금액 환산 시 원문 표기를 괄호 안에 함께 병기하도록 지시합니다(예: 99년 11월(Nov-99)).
 
 공식 CLI 근거: https://learn.chatgpt.com/docs/non-interactive-mode
