@@ -24,7 +24,7 @@
   "app_version": "2.6.0",
   "translations": {
     "file": "data/translations.json",
-    "sha256": "f92cb4446da5a9d43ca6d17e93f57942d1bca76263898874ce35c4cc2f88f92f",
+    "sha256": "630aadbb57bee7aba644ae6fcbe2e7935576b3e882953e785a9304d29e8a3f8e",
     "count": 889
   },
   "shared_state": {
