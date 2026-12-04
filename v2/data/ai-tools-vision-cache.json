@@ -7169,5 +7169,38 @@
     "category_ko": "AI / 웹 자동화",
     "owner_hint": "browser-use",
     "provider": "gemini"
+  },
+  "codex-gpt-6.1-sol-v1:02cacf419705d828f57f4c26d3a4d80fc64441f469d53b6c5efb5bc8a6399661": {
+    "is_github": true,
+    "github_urls": [
+      "https://github.com/tldraw/tldraw"
+    ],
+    "title": "tldraw",
+    "description_ko": "React를 위한 무한 캔버스(Infinite Canvas) SDK 및 디지털 화이트보드 라이브러리",
+    "category_ko": "라이브러리/SDK",
+    "owner_hint": "tldraw",
+    "provider": "gemini"
+  },
+  "codex-gpt-6.1-sol-v1:16ce6399be4324f69cc82263a1ed19cb563956e68568a18dcb7231d8abc4925a": {
+    "is_github": true,
+    "github_urls": [
+      "https://github.com/ggerganov/whisper.cpp"
+    ],
+    "title": "whisper.cpp",
+    "description_ko": "OpenAI의 Whisper 음성 인식 모델을 C/C++로 구현하여 고성능 및 경량화 추론을 지원하는 오픈소스 프로젝트",
+    "category_ko": "음성 인식",
+    "owner_hint": "ggerganov",
+    "provider": "gemini"
+  },
+  "codex-gpt-6.1-sol-v1:13d9ef497b5aee95778c74d7beb0088def684c1fc50be46f307362d22cffd959": {
+    "is_github": true,
+    "github_urls": [
+      "https://github.com/fastai/claudette"
+    ],
+    "title": "claudette",
+    "description_ko": "Anthropic의 Claude API를 간편하게 활용할 수 있도록 돕는 Python 래퍼 라이브러리",
+    "category_ko": "AI / 머신러닝",
+    "owner_hint": "fastai",
+    "provider": "gemini"
   }
 }
