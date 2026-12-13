@@ -16424,8 +16424,8 @@
       "translated": [],
       "content_hash": "ac54eedf03158e58",
       "status": "failed",
-      "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-      "failed_at": "2026-12-12T16:31:00.329002+00:00"
+      "error": "Gemini quota throttled (429, 60s cooldown)",
+      "failed_at": "2026-12-13T17:57:44.324580+00:00"
     }
   },
   "reply:2114578442276753850:2114580713437892835": {
@@ -19258,8 +19258,8 @@
       "translated": [],
       "content_hash": "27e9cadefcbc0642",
       "status": "failed",
-      "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-      "failed_at": "2026-12-12T16:31:31.582586+00:00"
+      "error": "Gemini quota cooldown (429, retry after cooldown)",
+      "failed_at": "2026-12-13T17:57:49.368259+00:00"
     }
   },
   "reply:1828917713848414334:1829001713287880717": {
