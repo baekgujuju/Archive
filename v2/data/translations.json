@@ -21317,31 +21317,42 @@
       "듀엣,dot과 같은 에이전트가 로컬 클로드 코드, 코덱스 세션을 호출해 작업을 지시하는 구조다.",
       "Aside가 총 사령관이라면, 에이전트는 각 분야의"
     ],
-    "translated": [],
+    "translated": [
+      "4/ 백엔드 레이어\n에이전트별로 개별 가상 컴퓨팅 환경을 제공하지만, 성능이 좋지 못하다. 고도화된 작업들은 로컬 PC의 세션을 호출해 진행한다.",
+      "듀엣,dot과 같은 에이전트가 로컬 클로드 코드, 코덱스 세션을 호출해 작업을 지시하는 구조다.",
+      "Aside(어사이드)가 총 사령관이라면, 에이전트는 각 분야의"
+    ],
     "content_hash": "6fb0e5f175682e2d",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779837+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.646432+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:1986151102287650896:1986151613418099174": {
     "paragraphs": [
       "간단히 말하면 이평선의 본질은 제 생각엔 \"평균값\"입니다.\n \n이평선을 이해하셨다고 자부하시나요?\n이평선 지표 끄고도 이평선 그릴 수 있어야합니다. \n그리되면 가격이 이렇게 움직이면 이평이 이리 움직인다도 머릿속에 있을거고, ltf상 가격 움직임을 htf에서 자연스레 연계도 될 겁니다."
     ],
-    "translated": [],
+    "translated": [
+      "간단히 말하면 이평선의 본질은 제 생각엔 \"평균값\"입니다.\n \n이평선을 이해하셨다고 자부하시나요?\n이평선 지표 끄고도 이평선 그릴 수 있어야합니다. \n그리되면 가격이 이렇게 움직이면 이평이 이리 움직인다도 머릿속에 있을거고, 하위 시간대(ltf)상 가격 움직임을 상위 시간대(htf)에서 자연스레 연계도 될 겁니다."
+    ],
     "content_hash": "5b15226734721cf1",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779750+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.644610+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2127993915206738235:2127993915928121833": {
     "paragraphs": [
       "Granite Docling V2 Playground - a Hugging Face Space by ibm-granite (https://t.co/RT9FvxlIYh)  https://t.co/RT9FvxlIYh"
     ],
-    "translated": [],
+    "translated": [
+      "Granite Docling V2 플레이그라운드 - ibm-granite의 Hugging Face 스페이스 (https://t.co/RT9FvxlIYh)  https://t.co/RT9FvxlIYh"
+    ],
     "content_hash": "3cb0f527873668bb",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779767+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.644951+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2132725005364740469:2132725024037786004": {
     "paragraphs": [
@@ -21349,22 +21360,31 @@
       "코드와 대용량 파일을 에이전트들이 공유할 수 있는 계층이 필요할 것이다.",
       "구글 드라이브가 모든 환경에서 호환성이 가장 좋으며, 깃헙은 대안이 딱히 없다."
     ],
-    "translated": [],
+    "translated": [
+      "6/ 공유 스토리지, 코드 레이어\n하나의 작업에서 이미지 에셋을 Gemini(제미나이)로 만들고, 영상은 GPT로 만들고, 코드는 클로드로 짠다고 해보자.",
+      "코드와 대용량 파일을 에이전트들이 공유할 수 있는 계층이 필요할 것이다.",
+      "구글 드라이브가 모든 환경에서 호환성이 가장 좋으며, 깃헙은 대안이 딱히 없다."
+    ],
     "content_hash": "d3af42a91930555c",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779853+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.646867+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2128014527833006509:2128100799289192753": {
     "paragraphs": [
       "아주 좋아요. 공공데이터포털 😍😍😍\n관세청, 해양수산부... 대시보드 만들고 싶은 거 자료는 거의 여기서 다 끌어올 수 있을 듯요.",
       "저도 소금 수입현황은 관세청 api로,\n김 생산현황은 해수부 api로... 굿"
     ],
-    "translated": [],
+    "translated": [
+      "아주 좋아요. 공공데이터포털 😍😍😍\n관세청, 해양수산부... 대시보드 만들고 싶은 거 자료는 거의 여기서 다 끌어올 수 있을 듯요.",
+      "저도 소금 수입현황은 관세청 API(응용 프로그래밍 인터페이스)로,\n김 생산현황은 해수부 API로... 좋습니다"
+    ],
     "content_hash": "6c24feed4b4d46ea",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779732+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.644095+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2126672817156751858:2122806960990896434": {
     "paragraphs": [
@@ -21372,11 +21392,16 @@
       "11월 30일까지 가입하세요",
       "주문하기 (https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e)  https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e"
     ],
-    "translated": [],
+    "translated": [
+      "스타링크(Starlink) 키트를 50% 할인된 가격에 이용하세요. 이동 중에도 이용 가능한 빠르고 안정적인 인터넷을 경험하세요.",
+      "11월 30일까지 가입하세요",
+      "주문하기 (https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e)  https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e"
+    ],
     "content_hash": "f4ed10ad98e2977a",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779715+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.643780+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2127993915206738235:2121105860386529742": {
     "paragraphs": [
@@ -21384,11 +21409,16 @@
       "당신을 기다리는 아기 호랑이 형제 + 검은 호랑이\n🐯 https://t.co/cVpc7eUt9e?twclid=2b29o72fli4x43vtvkth0nist0",
       "🐅무슨 떡 줄지 고민하러 가기\nLearn more (https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0)  https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0"
     ],
-    "translated": [],
+    "translated": [
+      "🐯: 크아앙! 떡을 내놓아라, 인간!\nㅋ뭐 귀여우면 줄 것 같아? oO(무슨 떡을 좋아할까?)",
+      "당신을 기다리는 아기 호랑이 형제 + 검은 호랑이\n🐯 https://t.co/cVpc7eUt9e?twclid=2b29o72fli4x43vtvkth0nist0",
+      "🐅무슨 떡 줄지 고민하러 가기\n자세히 보기 (https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0)  https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0"
+    ],
     "content_hash": "72887ff804062237",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779806+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.645317+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2132725005364740469:2132725011744231902": {
     "paragraphs": [
@@ -21396,22 +21426,31 @@
       "브라우저로 모든 에이전트들을 지휘하고, 노션, 슬랙, 인터넷, 유튜브 등등 브라우저로 가능한 모든 서비스들을 컨트롤한다.",
       "오늘 출시한 GPT Skydive등"
     ],
-    "translated": [],
+    "translated": [
+      "2/ 프론트엔드 레이어\n대부분의 서비스, 에이전트들은 웹 기반이다, Aside(어사이드)와 같은 브라우저 기반 도구는 최고의 오케스트레이션 도구다.",
+      "브라우저로 모든 에이전트들을 지휘하고, 노션, 슬랙, 인터넷, 유튜브 등등 브라우저로 가능한 모든 서비스들을 컨트롤한다.",
+      "오늘 출시한 GPT Skydive(스카이다이브) 등"
+    ],
     "content_hash": "13815ef42897cd59",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779822+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.646143+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2126597705816486072:2074088303339491680": {
     "paragraphs": [
       "166 open issues. 71 contributors last week. Room for more.",
       "Pick your issue. (https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59)  https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59"
     ],
-    "translated": [],
+    "translated": [
+      "열린 이슈 166개. 지난주 기여자 71명. 더 참여할 여지가 있습니다.",
+      "이슈를 골라보세요. (https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59)  https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59"
+    ],
     "content_hash": "1bd8dba560a514a7",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779607+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.643397+00:00",
+    "chunk": "posts-x.json"
   },
   "reply:2132787597814689837:2132379642883719238": {
     "paragraphs": [
@@ -21419,10 +21458,15 @@
       "저는 VWAP 쓰겠습니다",
       "VWAP이 압도적인 이유라고 생각하는건 3가지예요."
     ],
-    "translated": [],
+    "translated": [
+      "캔들은 \"아 이제는 흐름을 읽을 수 있다\" 수준이 되었다면\n매매 하면서 지표 반드시 하나만 딱 쓸 것을 고른다면",
+      "저는 VWAP 쓰겠습니다",
+      "VWAP(거래량가중평균가격)이 압도적이라고 생각하는 이유는 3가지예요."
+    ],
     "content_hash": "b093dc72ff5a199e",
-    "status": "failed",
-    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:13:04.779543+00:00"
+    "status": "ok",
+    "validation_version": 2,
+    "translated_at": "2026-12-18T05:02:32.642496+00:00",
+    "chunk": "posts-x.json"
   }
 }
