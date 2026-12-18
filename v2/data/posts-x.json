@@ -40641,6 +40641,2050 @@
         },
         "capture_type": "text"
       }
+    },
+    {
+      "tweetId": "2132787597814689837",
+      "sourceUrl": "https://x.com/Mason_yoon94/status/2132787597814689837",
+      "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+      "createdAt": "",
+      "fullText": "",
+      "author": {
+        "handle": "@Mason_yoon94",
+        "name": "Mason_yoon94"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-c4ed3c06cf2e89f9c6c9b63d5f922f1f69706a8f37b60275512695f69597626a.jpg",
+          "alt": "Article cover image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-af39089c4d1f28c9c1027faf4912ceb16be3e181f09b4e9fe2405d3c0282f213.png",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-9e274928ee9c5a781746738d3d054e0c634217fc542adbde5ae99060532b4dc5.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-3733437ef2115a049409d935169e73d99d01bd4d148959331f21a5bfaa88b1ab.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-96fcf82cd62ccb740fbf177a4fb2d074b274b6b8af2d3499538c53352dbd33a5.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-337aa17c819700a20c5675315b4153c1b98d4f472e16808a9a1b0b3842ff1e73.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-cb7c1dfeb782e020182eead6489d147aa5b96deb768e74e4ba713752ee76e6c3.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-9f9d08eb15ed78031e63a482d9ae3da75b5f632d5a2aa88f0c3fe89e07771fd7.jpg",
+          "alt": ""
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-45ecf8de727cf8c5cdd5c15ccbef1e3a5ab402faedfbb46cad33c7b6aaf594bd.jpg",
+          "alt": ""
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": {
+        "tweetId": "2132379642883719238",
+        "sourceUrl": "https://x.com/Mason_yoon94/status/2132379642883719238",
+        "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+        "createdAt": "",
+        "fullText": "캔들은 \"아 이제는 흐름을 읽을 수 있다\" 수준이 되었다면\n매매 하면서 지표 반드시 하나만 딱 쓸 것을 고른다면 \n\n저는 VWAP 쓰겠습니다\n\nVWAP이 압도적인 이유라고 생각하는건 3가지예요.",
+        "author": {
+          "handle": "@Mason_yoon94",
+          "name": "Mason_yoon94"
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-6f250b2b115e269626b9c3f2ea45921413f947247c7b751fcbe308fb1a2353f3.jpg",
+            "alt": "Image"
+          }
+        ],
+        "links": [],
+        "stats": {}
+      },
+      "replies": [
+        {
+          "tweetId": "2132379642883719238",
+          "sourceUrl": "https://x.com/Mason_yoon94/status/2132379642883719238",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "캔들은 \"아 이제는 흐름을 읽을 수 있다\" 수준이 되었다면\n매매 하면서 지표 반드시 하나만 딱 쓸 것을 고른다면 \n\n저는 VWAP 쓰겠습니다\n\nVWAP이 압도적인 이유라고 생각하는건 3가지예요.",
+          "author": {
+            "handle": "@Mason_yoon94",
+            "name": "Mason_yoon94"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-6f250b2b115e269626b9c3f2ea45921413f947247c7b751fcbe308fb1a2353f3.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132788542640476440",
+          "sourceUrl": "https://x.com/BTC_WyckoffLab/status/2132788542640476440",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "아아... 떴다",
+          "author": {
+            "handle": "@BTC_WyckoffLab",
+            "name": "BTC_WyckoffLab"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132788954026082759",
+          "sourceUrl": "https://x.com/Mason_yoon94/status/2132788954026082759",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "5시간 걸렸다...",
+          "author": {
+            "handle": "@Mason_yoon94",
+            "name": "Mason_yoon94"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132792905924493488",
+          "sourceUrl": "https://x.com/damipov/status/2132792905924493488",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "감사합니다!",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132793183855956256",
+          "sourceUrl": "https://x.com/Mason_yoon94/status/2132793183855956256",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "도움되시면 좋겠습니다 !",
+          "author": {
+            "handle": "@Mason_yoon94",
+            "name": "Mason_yoon94"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132798438916108562",
+          "sourceUrl": "https://x.com/Macaujeongc/status/2132798438916108562",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "북마크 추가!!",
+          "author": {
+            "handle": "@Macaujeongc",
+            "name": "Macaujeongc"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132799885691048004",
+          "sourceUrl": "https://x.com/Mason_yoon94/status/2132799885691048004",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "야호! 감사합니다!",
+          "author": {
+            "handle": "@Mason_yoon94",
+            "name": "Mason_yoon94"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132844829315051928",
+          "sourceUrl": "https://x.com/algotooza/status/2132844829315051928",
+          "capturedAt": "2026-12-17T23:25:00.138053+00:00",
+          "createdAt": "",
+          "fullText": "대박 👍 재능 기부 천사 십니다 🫶",
+          "author": {
+            "handle": "@algotooza",
+            "name": "algotooza"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        }
+      ],
+      "quoteStatus": "extracted",
+      "captureType": "media-only",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/Mason_yoon94/status/2132787597814689837",
+        "observed_main_url": "https://x.com/Mason_yoon94/status/2132787597814689837",
+        "author_handle": "Mason_yoon94",
+        "body_status": "media-only",
+        "quote_status": "extracted",
+        "replies_scope": {
+          "collected": 8,
+          "max": 9
+        },
+        "capture_type": "media-only"
+      }
+    },
+    {
+      "tweetId": "2126597705816486072",
+      "sourceUrl": "https://x.com/Alisvolatprop12/status/2126597705816486072",
+      "capturedAt": "2026-12-16T01:55:27.781000+00:00",
+      "createdAt": "2026-11-28T08:42:57.000Z",
+      "fullText": "레오폴드 아쉔버거의 상황인식 펀드의 3분기 레터(2026.11.24)을 보고 있는 데 초장부터 쎄게 나가네요.\n\n“이것이 거품이 아닐 경우에 대해 정서적으로 대비가 된 사람은 그리 많지 않다.” \n@tszzl (https://x.com/tszzl)",
+      "author": {
+        "handle": "@Alisvolatprop12",
+        "name": "Alisvolatprop12"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-eb5f80bf1ab026e148345b5dd79995ed69eb98f9a08f0b917490328753eb25fb.png",
+          "alt": "Image"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://x.com/tszzl",
+          "text": "@tszzl",
+          "kind": "body"
+        }
+      ],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2126598535353376861",
+          "sourceUrl": "https://x.com/tslasoxllo49798/status/2126598535353376861",
+          "capturedAt": "2026-12-16T01:55:27.781000+00:00",
+          "createdAt": "2026-11-28T08:46:15.000Z",
+          "fullText": "주가가 패닉먹은거 맞지만\n진짜 거품을 안봐서 글쵸 뭐 ㅎ",
+          "author": {
+            "handle": "@tslasoxllo49798",
+            "name": "tslasoxllo49798"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126600929508221197",
+          "sourceUrl": "https://x.com/Alisvolatprop12/status/2126600929508221197",
+          "capturedAt": "2026-12-16T01:55:27.781000+00:00",
+          "createdAt": "2026-11-28T08:55:46.000Z",
+          "fullText": "메모리 반도체 기업들이 많이 오르긴 했습니다만, 진짜 버블이 나오려면 앤트로픽이 한 10조 달러 찍는 상황 정도는 되어야... ㅋㅋ",
+          "author": {
+            "handle": "@Alisvolatprop12",
+            "name": "Alisvolatprop12"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2074088303339491680",
+          "sourceUrl": "https://x.com/vincent_hus/status/2074088303339491680",
+          "capturedAt": "2026-12-16T01:55:27.781000+00:00",
+          "createdAt": "",
+          "fullText": "166 open issues. 71 contributors last week. Room for more.\n\nPick your issue. (https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59)  https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59",
+          "author": {
+            "handle": "@vincent_hus",
+            "name": "vincent_hus"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-d3c3792dc60f8e1bd177f75970fbbe3a5e93f1c890ea3bfb70b50d1f51eed6d1.jpg",
+              "alt": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "https://github.com/Tracer-Cloud/opensre/?twclid=246atbxv5q642sxb9jnj7qrk59",
+              "text": "Pick your issue.",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126604837249016174",
+          "sourceUrl": "https://x.com/BSPK_/status/2126604837249016174",
+          "capturedAt": "2026-12-16T01:55:27.781000+00:00",
+          "createdAt": "2026-11-28T09:11:18.000Z",
+          "fullText": "저도 읽는 중입니다 ㅎㅎ 좋네요.",
+          "author": {
+            "handle": "@BSPK_",
+            "name": "BSPK_"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/Alisvolatprop12/status/2126597705816486072",
+        "observed_main_url": "https://x.com/Alisvolatprop12/status/2126597705816486072",
+        "author_handle": "Alisvolatprop12",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 4,
+          "max": 5
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2126843074093678851",
+      "sourceUrl": "https://x.com/AlexZio00/status/2126843074093678851",
+      "capturedAt": "2026-12-16T01:55:30.046000+00:00",
+      "createdAt": "2026-11-29T00:57:58.000Z",
+      "fullText": "원자재 주기로 보면 시클리컬 중 먼저 유동성을 반영하는 자산은 금, 이를 바짝 추격하는 것은 필라델피아 반도체 지수, 약간 더 시차 두고 반영하는 것은 구리. 경기 사이클 확장->정점 구간에는 늘 화석연료 + 이를 원료로 삼는 일부 비철금속과 비료. 지난해와 올해 연간 전망대로 2027년 에너지 슈퍼 사이클을 기대하는 이유",
+      "author": {
+        "handle": "@AlexZio00",
+        "name": "AlexZio00"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-c30687ab3cc14ba847b03a2a4a9cbaeb33a95582899981da15a24e806cb77060.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2126843076249604204",
+          "sourceUrl": "https://x.com/AlexZio00/status/2126843076249604204",
+          "capturedAt": "2026-12-16T01:55:30.046000+00:00",
+          "createdAt": "2026-11-29T00:57:58.000Z",
+          "fullText": "출처\n\nt.me\n대신증권 원자재 최진영 (https://t.co/B9tUoQ3VG4)  https://t.co/B9tUoQ3VG4",
+          "author": {
+            "handle": "@AlexZio00",
+            "name": "AlexZio00"
+          },
+          "media": [],
+          "links": [
+            {
+              "url": "https://t.co/B9tUoQ3VG4",
+              "text": "t.me\n대신증권 원자재 최진영",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126883275960692971",
+          "sourceUrl": "https://x.com/myadvan/status/2126883275960692971",
+          "capturedAt": "2026-12-16T01:55:30.046000+00:00",
+          "createdAt": "2026-11-29T03:37:43.000Z",
+          "fullText": "미국 데센건설에 필요한 전력이 병목이라 온사이트 발전이 대세가 되고 있다는데 그럼 천연가스가 대부분인 발전기 사용이 늘면서 천연가스 가격이 오를 전망이 조큼 있다고 그록이 얘기해 줌. 비중이 5.5% 정도라나  그렇답니다.  이 정도면 나비효과 가능? ㅋㅋㅋ",
+          "author": {
+            "handle": "@myadvan",
+            "name": "myadvan"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126892919735120189",
+          "sourceUrl": "https://x.com/AlexZio00/status/2126892919735120189",
+          "capturedAt": "2026-12-16T01:55:30.046000+00:00",
+          "createdAt": "2026-11-29T04:16:02.000Z",
+          "fullText": "ㅋㅋㅋ ✨️👍",
+          "author": {
+            "handle": "@AlexZio00",
+            "name": "AlexZio00"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/AlexZio00/status/2126843074093678851",
+        "observed_main_url": "https://x.com/AlexZio00/status/2126843074093678851",
+        "author_handle": "AlexZio00",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 3,
+          "max": 4
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2126672817156751858",
+      "sourceUrl": "https://x.com/damipov/status/2126672817156751858",
+      "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+      "createdAt": "2026-11-28T13:41:25.000Z",
+      "fullText": "주도주와 상대강도(L) - 캔슬림 8편\n\n안녕하세요 김대미입니다. 26년 11월말 현재 시장은 조정중입니다. 폭락이 나왔다가 또 큰 반등이 나오곤 합니다. 그런 반등에서 작년에 잘 올랐던 이름부터 찾기는 쉽습니다. 하지만 그걸 제일 경계해야 합니다. 그 이름이 올해에도 시장보다 강한지는 다른 문제이기 때문입니다.\n\n캔슬림의 L은 리더(주도주)와 소외주(Leaders and Laggards)입니다. 리더는 많이 오른 이름이 아니라, 지금 비교하는 구간에서 시장보다 강한 종목입니다. 이 편에서는 상대강도를 가려내고 주도주를 파악하는 법을 알아 보겠습니다.\n\n1. 주가가 내려도 상대강도는 올라갈 수 있습니다\n\n상대강도선은 종목 가격을 시장 가격으로 나눈 선입니다. 종목이 시장보다 빠르게 오르면 이 비율이 커집니다. 둘 다 내리는 동안에도 종목이 덜 내리면 비율은 올라갑니다. 그래서 주가가 오르는 것과 상대강도가 오르는 것은 서로 다른 이야기입니다.\n\n델(\n$DELL (https://x.com/search?q=%24DELL&src=cashtag_click) \n)은 2026년 11월 19일에 0.18% 내렸습니다. 같은 날 QQQ는 2.19% 내렸습니다. 시장이 더 많이 내려간 하루였습니다. 이날 델의 상대강도는 전날보다 2.06% 높아졌습니다. 주가가 내렸는데도 비율이 올라간 장면입니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126336070581362688) \n\n상대강도가 올랐다고 해서 그날 바로 들어갈 자리가 나오는 것은 아닙니다. 가격 자체가 지지선을 지키는지, 매수자리에 와있는지, 셋업이 나왔는지 모두 기존 룰대로 해야합니다. 상대강도는 확인 용입니다. \n\n2. 실전에서 상대강도를 확인하는 법\n\n위에는 그저 상대강도란 어떤건가 하는 계산식이고. 계산식을 외울 필요는 없다고 봅니다. 제가 실제로 확인하는 방법은 두 가지입니다.\n\n하나는 인베스터스 비즈니스 데일리(IBD)의 RS Rating입니다. 한 종목의 최근 12개월 주가 성과를 전체 종목과 비교해 1부터 99까지 매긴 백분위 점수이고, 최근 분기의 움직임에 더 큰 비중을 둡니다. 90이면 지난 1년 동안 그 종목이 전체의 약 90%보다 더 강했다는 뜻입니다.\n\n다른 하나는 앞에서 본 상대강도선입니다. 차트 아래에서 종목을 시장으로 나눈 선이 오르는지, 최근 고점을 지키는지 보면 됩니다. 저는 TradingView에서 Fred6724가 만든 RS Rating 인디케이터를 사용합니다. (\nhttps://www.tradingview.com/script/pziQwiT2/ \n). \n\n설치하면 주가 아래에 상대강도선과 1부터 99까지의 숫자가 일봉 기준으로 표시됩니다. 다만 이 숫자도 IBD의 공식 값이 아니라 같은 방식을 흉내 낸 추정치이고, 계산 방식이 조금 달라 값이 조금씩 다를 수 있습니다. 하지만 강한 종목이 100에 근접하는건 거의 변함이 없습니다. \n\n실제로 적용하면 이렇게 보입니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126313029512159232) \n\n3. 이끄는 동안의 리더는 99 근처를 지켰습니다\n\n과거 장을 다시 보면, 진짜 리더는 이끄는 구간에서 상대강도가 거의 늘 99 근처에 있었습니다. \n\n2020년 테슬라(\n$TSLA (https://x.com/search?q=%24TSLA&src=cashtag_click) \n)가 그해 시장을 이끌던 동안, 상대강도 추정치는 253거래일 모두 97 이상이었고 대부분은 99 근처에 머물렀습니다. 그해 최저점도 98.0이었습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182255831691264) \n\n2023년 봄부터 2024년 초, 엔비디아(\n$NVDA (https://x.com/search?q=%24NVDA&src=cashtag_click) \n)가 이끌던 구간도 비슷했습니다. 2023년 5월부터 2024년 2월까지 210거래일 동안 상대강도 추정치는 하루도 95 아래로 내려가지 않았고, 그중 198일(94.3%)은 97 이상이었습니다. 그 구간 최저점은 96.5였습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182254376263680) \n\n슈퍼마이크로(\n$SMCI (https://x.com/search?q=%24SMCI&src=cashtag_click) \n)는 2023년 6월부터 2024년 3월까지 208거래일 모두 97 이상이었습니다. 그 구간 최저점은 97.6이었고, 역시 99 근처를 지켰습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182258625105920) \n\n세 경우 모두, 이끄는 동안의 상대강도는 잠시 반등한 점수가 아니라 오래 유지된 자리에 가까웠습니다. 공식 RS Rating의 99와 제 추정치의 자릿수는 다를 수 있지만, 리더는 중간 중간 조정이 살짝 나와도 거의 99를 쭉 유지하며 강세를 이어갑니다.\n\n4. 50 아래에서 기던 종목은 역전이 나오기 너무 어렵습니다\n\n반대편도 함께 보겠습니다. 상대강도가 50 아래에 오래 머물렀던, 거래가 활발한 종목들입니다. 싼 가격만 보고 기다린 자리에서 극적인 반전이 나왔는지 확인할 수 있습니다.\n\n페이팔(\n$PYPL (https://x.com/search?q=%24PYPL&src=cashtag_click) \n)은 2021년 10월부터 2024년 6월까지 689거래일 동안 거의 매일 50 아래에 있었습니다. 그 기간에 50을 넘긴 날은 단 사흘이었고, 최고점도 53.9에 그쳤습니다. 80이나 90까지 올라간 날은 없었습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182260386725888) \n\n에스티로더(\n$EL (https://x.com/search?q=%24EL&src=cashtag_click) \n)는 2022년 초부터 2024년 말까지 거래일의 95.8%를 50 아래에서 보냈습니다. 그 구간에서 90을 만든 적은 없었고, 2024년 마지막 거래일의 추정치도 1.6이었습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182264052539392) \n\n나이키(\n$NKE (https://x.com/search?q=%24NKE&src=cashtag_click) \n)도 2021년 11월부터 2024년 말까지 상대강도가 90까지 올라간 적이 없었습니다. 같은 기간 거래일의 81.0%를 50 아래에서 보냈고, 2024년을 12.0으로 마쳤습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126182267080855552) \n\n세 사례 모두, 50 아래에서 기던 동안에는 리더의 움직임이 나오지 않았습니다. 나중에 다른 국면이 열릴 수는 있습니다. 다만 그 약한 구간 안에서 반전을 기대하기에는 어렵습니다.\n\n5. 2026년 마이크론과 로빈후드의 케이스\n\n올해 두 종목은 완전 갈렸습니다. 마이크론은 2026년 1월 2일부터 11월 18일까지 222거래일 동안 상대강도 추정치가 하루도 95 아래로 내려가지 않았고, 그중 216일(97.3%)은 97 이상이었습니다. 11월 말 조정에서는 그 자리가 흔들려, 11월 25일 종가 기준 추정치는 86.2까지 내려왔습니다. 주가도 자연스레 50% 하락했습니다.\n\n로빈후드는 2025년 한 해 동안 99 근처에 있었습니다. 250거래일 모두 95 이상이었고, 그중 239일(95.6%)은 97 이상이었습니다. 2026년에는 달라져, 2월 4일 이후 50 아래로 내려간 날이 많아졌고 연초 이후 227거래일 가운데 146일(64.3%)을 50 아래에서 보냈습니다. 4월 14일 추정치는 22.2였고, 11월 25일에는 4.1이었습니다.\n\n같은 시장에서 한쪽은 이끄는 동안 99 근처를 지켰고, 다른 한쪽은 50 아래로 내려가 오래 머물렀습니다. 지난해 많이 오른 종목을 올해의 리더 목록에 그대로 옮길 이유가 전혀 없습니다. \n\n (https://x.com/damipov/article/2126672817156751858/media/2126182271572938753) \n\n6. 사기 전에 이 순서로 확인합니다\n\n시장의 새 반등을 볼 때 저는 익숙한 이름보다, 지금 구간에서 상대강도가 강한지를 먼저 봅니다. 다만 99 근처라고 무적이 아닙니다. 가격이 약세를 보이면 그건 무시할 수가 없습니다. 가격의 움직임과 상대강도는 다른 일입니다. \n\n매수 준비를 하기 위해 종목의 상대강도와 건강도 체크방법을 아래 카드로 정리했습니다.\n\n (https://x.com/damipov/article/2126672817156751858/media/2126327754367127552) \n\n이어 읽기\n\n대박주는 뜨기 직전에 어떤 모습이었을까: 캔슬림 1편 (https://x.com/damipov/status/2113126575554359479) \n\n싼 주식의 함정: 반토막 난 주식은 왜 또 반토막 날까 - 캔슬림 2편 (https://x.com/damipov/status/2113448445126344710) \n\n손절: 작은 손실이 큰 손실을 막는다 - 캔슬림 3편 (https://x.com/damipov/status/2114859283968078121) \n\n가장 비싼 주식이 오히려 안전한 이유: 1,493개 종목 데이터와 신고가의 비밀 - 캔슬림 4편 (https://x.com/damipov/status/2115355854904180739) \n\n차트보다 먼저 보는 숫자 하나: 분기 실적(C) - 캔슬림 5편 (https://x.com/damipov/status/2117490075017834880) \n\n성장이 빨라지는 주식, 느려지는 주식: 연간 실적(A) - 캔슬림 6편 (https://x.com/damipov/status/2119655978002223172) \n\n주식 수가 줄어도 사는 사람이 없으면 오르지 않습니다: 공급과 수요(S) 읽는 법 - 캔슬림 7편 (https://x.com/damipov/status/2123591120848556471) \n\n9편 · 기관의 참여 (I) (곧 공개)\n\n정보 제공용, 투자 권유 아님",
+      "author": {
+        "handle": "@damipov",
+        "name": "damipov"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-6c4dedb46208c13a5b1f4e5f30aa6c5cf1f4b23f76f1a9507a77bfb8c005a1e3.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-8f99675a4fc00fd74da20d838e1ff97de8c2b2282659340c9dd3dfe4b37db9c5.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-e35237f4701c2bccd625468e5ee98f3d7716af58397623d4b642c54a2531622c.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-d9a9786d7b74299f3d4d9303e98f828361cb9ed5829a10743bfb7c5fc25e0d4c.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-49b82025a9e65b269cdaf76b88fca7e03b612e82460103e47c54886fcab6aa21.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-2c7c7328c4611cdb4462ce009f860787ad996574d3b093119e5a212313e94556.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-0ed6cb532709dd791cd86aa837e2bba0f544d1733132b8ea42f7e3b91ec01fe5.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-1d2a943b0c19892a2eb107d034118ca70ff1544c60c72502eb8414697b8a9037.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-0d9de7469476560e235218f01c25c65026c00e9e293f7e75031b1adaa25a04a5.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-ba832458fb96357af53fd2c59aa9cec6a7ef40589b92dbcecd9ce2371ffccbc8.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-c565a084d1e4e4ff3689a57e3b6ff90da01a1bb3dfd0242aa3996ac57771add7.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://x.com/search?q=%24DELL&src=cashtag_click",
+          "text": "$DELL",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126336070581362688",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://www.tradingview.com/script/pziQwiT2/",
+          "text": "https://www.tradingview.com/script/pziQwiT2/",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126313029512159232",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24TSLA&src=cashtag_click",
+          "text": "$TSLA",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182255831691264",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24NVDA&src=cashtag_click",
+          "text": "$NVDA",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182254376263680",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24SMCI&src=cashtag_click",
+          "text": "$SMCI",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182258625105920",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24PYPL&src=cashtag_click",
+          "text": "$PYPL",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182260386725888",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24EL&src=cashtag_click",
+          "text": "$EL",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182264052539392",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24NKE&src=cashtag_click",
+          "text": "$NKE",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182267080855552",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126182271572938753",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/article/2126672817156751858/media/2126327754367127552",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2113126575554359479",
+          "text": "대박주는 뜨기 직전에 어떤 모습이었을까: 캔슬림 1편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2113448445126344710",
+          "text": "싼 주식의 함정: 반토막 난 주식은 왜 또 반토막 날까 - 캔슬림 2편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2114859283968078121",
+          "text": "손절: 작은 손실이 큰 손실을 막는다 - 캔슬림 3편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2115355854904180739",
+          "text": "가장 비싼 주식이 오히려 안전한 이유: 1,493개 종목 데이터와 신고가의 비밀 - 캔슬림 4편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2117490075017834880",
+          "text": "차트보다 먼저 보는 숫자 하나: 분기 실적(C) - 캔슬림 5편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2119655978002223172",
+          "text": "성장이 빨라지는 주식, 느려지는 주식: 연간 실적(A) - 캔슬림 6편",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/damipov/status/2123591120848556471",
+          "text": "주식 수가 줄어도 사는 사람이 없으면 오르지 않습니다: 공급과 수요(S) 읽는 법 - 캔슬림 7편",
+          "kind": "body"
+        }
+      ],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2126769623819501935",
+          "sourceUrl": "https://x.com/SianRN01/status/2126769623819501935",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T20:06:06.000Z",
+          "fullText": "😍 잘읽엇습니당",
+          "author": {
+            "handle": "@SianRN01",
+            "name": "SianRN01"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126955233192616234",
+          "sourceUrl": "https://x.com/damipov/status/2126955233192616234",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-29T08:23:39.000Z",
+          "fullText": "감사합니당 ㅎㅎ",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126679981711618186",
+          "sourceUrl": "https://x.com/theodore_invest/status/2126679981711618186",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:09:54.000Z",
+          "fullText": "상대강도 사랑꾼의 시선을 사로잡은 아티클",
+          "author": {
+            "handle": "@theodore_invest",
+            "name": "theodore_invest"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126687438097813523",
+          "sourceUrl": "https://x.com/damipov/status/2126687438097813523",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:39:31.000Z",
+          "fullText": "ㅋㅋㅋ RS 사랑꾼 테오도르님",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126711383568077073",
+          "sourceUrl": "https://x.com/algotooza/status/2126711383568077073",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T16:14:40.000Z",
+          "fullText": "요즘 RS 지표 올려 놓고 열심히 보고 있는 중에 보석 같은 글을 올려 주셨네요 ㅎㅎ 감사 합니다!",
+          "author": {
+            "handle": "@algotooza",
+            "name": "algotooza"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126955281536131299",
+          "sourceUrl": "https://x.com/damipov/status/2126955281536131299",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-29T08:23:50.000Z",
+          "fullText": "감사합니다!! 🙏🙏",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126683939402318028",
+          "sourceUrl": "https://x.com/moneytrainer123/status/2126683939402318028",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:25:37.000Z",
+          "fullText": "볼 때 마다 아티클 퀄리티가 진짜 ㄷㄷ합니다",
+          "author": {
+            "handle": "@moneytrainer123",
+            "name": "moneytrainer123"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126687511372247433",
+          "sourceUrl": "https://x.com/damipov/status/2126687511372247433",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:39:49.000Z",
+          "fullText": "읽어주셔서 감사합니다!! 🙇‍♀️",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126685774464905618",
+          "sourceUrl": "https://x.com/Dalchostock/status/2126685774464905618",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:32:55.000Z",
+          "fullText": "잘봤습니다! 딱 궁금했던 내용인데 도움 많이 됐어요 🔥🔥🔥😊",
+          "author": {
+            "handle": "@Dalchostock",
+            "name": "Dalchostock"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126688580475163082",
+          "sourceUrl": "https://x.com/damipov/status/2126688580475163082",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-28T14:44:04.000Z",
+          "fullText": "도움이 되셨다니 다행입니다! 감사합니다 ^^",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2126859874621677784",
+          "sourceUrl": "https://x.com/binggulife/status/2126859874621677784",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-29T02:04:43.000Z",
+          "fullText": "와 진짜 정독했습니다 대미님 최고!!!",
+          "author": {
+            "handle": "@binggulife",
+            "name": "binggulife"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2126955207502463010",
+          "sourceUrl": "https://x.com/damipov/status/2126955207502463010",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "2026-11-29T08:23:33.000Z",
+          "fullText": "감사합니다! 🙇",
+          "author": {
+            "handle": "@damipov",
+            "name": "damipov"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2122806960990896434",
+          "sourceUrl": "https://x.com/Starlink/status/2122806960990896434",
+          "capturedAt": "2026-12-16T01:55:28.491000+00:00",
+          "createdAt": "",
+          "fullText": "Starlink 키트를 50% 할인된 가격에 이용하세요. 이동 중에도 이용 가능한 빠르고 안정적인 인터넷을 경험하세요.\n\n11월 30일까지 가입하세요\n\n주문하기 (https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e)  https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e",
+          "author": {
+            "handle": "@Starlink",
+            "name": "Starlink"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-fffd4ef76f61708f77d830ba19168959924d1b5eb87f5cf3c1e1e2ecf7245033.jpg",
+              "alt": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "https://www.starlink.com/kr/roam?referral=RC-481123-97289-21&utm_source=twitter&utm_medium=paid&utm_campaign=sls_kr_soc_twt_bro_dem&utm_content=sls_kr_soc_twt_bro_dem_rom_mtp_v4m_stc_ko-kr_hand-pmo-50off-nov30&twclid=251dcfvk63pvt8tgrxznphl9e",
+              "text": "주문하기",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": false
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/damipov/status/2126672817156751858",
+        "observed_main_url": "https://x.com/damipov/status/2126672817156751858",
+        "author_handle": "damipov",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 13,
+          "max": 14
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2126964444463063356",
+      "sourceUrl": "https://x.com/Mason_yoon94/status/2126964444463063356",
+      "capturedAt": "2026-12-16T01:55:29.863000+00:00",
+      "createdAt": "2026-11-29T09:00:15.000Z",
+      "fullText": "지지 받았나요? 저항 맞았나요?\n그 기준이 어려우신 분들 가장 쉬운 방법으로 해석할 보조지표 하나 알려드릴게요\n매수 거래량과 매도 거래량을 나눠서 보여주는 지표입니다.\n\n제가 드린 지표와 함께 \n아래 차트 캡쳐 부분을 해석해보세요~~\n이걸 해석 하실 수 있다면\n \"아 거래량 많은데 왜 돌파 못하냐! 지지안나오냐!\" \n\n구분 가능 함\n\n그 이후에는 \nCVD로 넘어가시면 더욱 \n지지와 저항 판단에 아주 큰 도움이 될 수 있습니다\n\n(정답은 타래에서)",
+      "author": {
+        "handle": "@Mason_yoon94",
+        "name": "Mason_yoon94"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-07782f4df6334f8231461b3f463ebd486c5abb9b1a8028c891f57064f4ec68b9.png",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-1bd471f1df60eba843711800c45f0aa7ec6ea88cab7b87b732e6cd8bbb2ec8f9.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2126965117250363435",
+          "sourceUrl": "https://x.com/Mason_yoon94/status/2126965117250363435",
+          "capturedAt": "2026-12-16T01:55:29.863000+00:00",
+          "createdAt": "2026-11-29T09:02:55.000Z",
+          "fullText": "정답은 아래\n매도 압력 발생 → 가격 하락 실패 → 공급 감소 → \n저항 재시험 → 공격적 매수 유입 → 저항 돌파\n\n매도 물량이 들어오는데 가격이 안 내려가면 흡수를 의심한다. 거래량이 줄어드는데 가격이 저항 아래에서 버티면 공급 감소 가능성을 관찰한다.\n\n저항 돌파 순간 매수 체결이 강해지고 가 격이 위에서 유지되면 돌파의 신뢰도가 높아진다\n\n결국 중요한 건 \n매수 거래량이 얼마나 많았느냐가 아니라, \n매도자가 가격을 내리기 위해 얼마나 노력했는데도 실패했느냐\n\n저항을 돌파하기 전에 매도세가 약해지고 있는지 \n확인할 수 있는 가격 압축 구간이 형성되었다는 것",
+          "author": {
+            "handle": "@Mason_yoon94",
+            "name": "Mason_yoon94"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/Mason_yoon94/status/2126964444463063356",
+        "observed_main_url": "https://x.com/Mason_yoon94/status/2126964444463063356",
+        "author_handle": "Mason_yoon94",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 1,
+          "max": 2
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2127027651840020867",
+      "sourceUrl": "https://x.com/simplspark/status/2127027651840020867",
+      "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+      "createdAt": "2026-11-29T13:11:25.000Z",
+      "fullText": "주말 차트 점검 중.\n\n반도체는 기술적으로는 다음주 무조건 단기 평균회기 롱자리 봐야하는. \n$SMH (https://x.com/search?q=%24SMH&src=cashtag_click) \n 하이볼륨 노드찍고 크게 되돌리는 움직임 마감.\n+ 맨 아래 오른쪽 동그라미 친 반도체 종목들 중 200일선을 유지하는 종목 비율이 10% 미만으로 아래 생각했던 캐피츌레이션 무빙이 나오고 섹터 브레스가 회복을 보이려는 시도.\n\n전닉이 전고 탈환 가주아 이런 단계는 시기상조이고 아래 같은 플레이는 아마 며칠짜리 단기 반등일 가능성이 높아보임.\n\n아래 이미지 하단 왼쪽을 보게 되면 22년장 이후 반도체가 찐반을 보여주었던 시장폭 지표기반 롱 시그널의 교합인데, 관찰할 수 있다 싶이 20일선을 회복하는 종목수가 제일 먼저, 그 다음 50일선을 회복하는 종목수, 그리고 제일 나중에 200일선을 회복하는 종목수들이 차례로 시그널을 보여주었음.\n\n지금의 경우 200일선이 가장 먼저 시그널을 보여주고 있는데, 이평으로 매매하는 분들 기준으로 설명하자면, 워낙에 급격하게 떨어져 가격이 20일선과 50일선간의 이격도가 엄청나게 벌어져 단기적으로 평균으로 회기하려할려는 가능성이 보인다는 점.\n\n솔직히 여기서 종목픽은 개어렵고, 섹터전반에 대한 베팅으로 \n$SMH (https://x.com/search?q=%24SMH&src=cashtag_click) \n 롱 깔짝거려볼만한 자리와 셋업. 손절은 반드시 전저이탈시 매니지 가능한 금액으로, 섹터 ETF도 지금 변동성이 매우 높은지라 계좌 10% 미만으로 소액 베팅해볼만한 정도인듯. \n\n벌써부터 상승추세 스타또 외치는 사람있음 사짜거나 그냥 초짜 호들갑이라 보면 되고 진짜 추세충이라면 이런 셋업은 아예 거들떠도 보지 않는게 정석.",
+      "author": {
+        "handle": "@simplspark",
+        "name": "simplspark"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-ccfa59df4518f87d700dc03e625345fcf3c264becf4373f048df61e5836e971f.png",
+          "alt": "Image"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://x.com/search?q=%24SMH&src=cashtag_click",
+          "text": "$SMH",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/search?q=%24SMH&src=cashtag_click",
+          "text": "$SMH",
+          "kind": "body"
+        }
+      ],
+      "stats": {},
+      "quoted": {
+        "tweetId": "2123771577628336484",
+        "sourceUrl": "https://x.com/simplspark/status/2123771577628336484",
+        "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+        "createdAt": "",
+        "fullText": "지수는 슬슬 단기로나마 롱각재야하는 이유 차트타래\n\n제 최애 헷징 지표인 빅스현물과 3개월물 스프레드의 기울기.\n과거 유의미한 저점을 보여주었던 제 기준 0.05를 넘어섰음. \n물론 관세빔이나 코로나때처럼 크래쉬가 나오는 경우에는 훨씬 더 튀겠지만 확률적으로는 최소한 단기 반등을 노려볼만한  x.com/simplspark/sta…",
+        "author": {
+          "handle": "@simplspark",
+          "name": "simplspark"
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-969c6bfcdc977d2383360f805f6004a1a5aeaeca47eaa104a0e63d2bd6dc30a5.png",
+            "alt": "Image"
+          }
+        ],
+        "links": [],
+        "stats": {}
+      },
+      "replies": [
+        {
+          "tweetId": "2127028865935810658",
+          "sourceUrl": "https://x.com/simplspark/status/2127028865935810658",
+          "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+          "createdAt": "2026-11-29T13:16:14.000Z",
+          "fullText": "참고",
+          "author": {
+            "handle": "@simplspark",
+            "name": "simplspark"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true,
+          "quoted": {
+            "tweetId": "2127028805776851368",
+            "sourceUrl": "https://x.com/simplspark/status/2127028805776851368",
+            "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+            "createdAt": "",
+            "fullText": "다만 여기서 리스크가 개높은게 빅스가 개떡상할 가능성도 보인다는 점. \n\n다음주가 진짜 중요해보임. 떡락이냐, 바닥다지기의 시작이냐 판가름이 날듯 함. \n\n암튼 천천히... 과욕이 문제임.  x.com/simplspark/sta…",
+            "author": {
+              "handle": "@simplspark",
+              "name": "simplspark"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-fa6e1339bf5cfde37191c6e3d33447fbb7fdedd8db6b6c5b429d95b7863f38e9.png",
+                "alt": "Image"
+              }
+            ],
+            "links": [],
+            "stats": {}
+          }
+        },
+        {
+          "tweetId": "2127039322536955963",
+          "sourceUrl": "https://x.com/tslasoxllo49798/status/2127039322536955963",
+          "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+          "createdAt": "2026-11-29T13:57:47.000Z",
+          "fullText": "오호..",
+          "author": {
+            "handle": "@tslasoxllo49798",
+            "name": "tslasoxllo49798"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2127031744952205551",
+          "sourceUrl": "https://x.com/carboybb/status/2127031744952205551",
+          "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+          "createdAt": "2026-11-29T13:27:40.000Z",
+          "fullText": "송민호 차트 중요하지요. 감사합니다. 저도 다시 전고 가려는게 아니고 롱충들 영혼까지 벗겨 먹을 가두리 같아서 드러켄 아재 말처럼 자금을 지키는게 우선임.",
+          "author": {
+            "handle": "@carboybb",
+            "name": "carboybb"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2127038644343246976",
+          "sourceUrl": "https://x.com/WebsterBri73166/status/2127038644343246976",
+          "capturedAt": "2026-12-16T01:55:28.072000+00:00",
+          "createdAt": "2026-11-29T13:55:05.000Z",
+          "fullText": "맞아요. 요즘 많은 사람들이 남들을 따라 투자할 뿐, 자신만의 생각은 완전히 사라진 것 같아요.",
+          "author": {
+            "handle": "@WebsterBri73166",
+            "name": "WebsterBri73166"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        }
+      ],
+      "quoteStatus": "extracted",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/simplspark/status/2127027651840020867",
+        "observed_main_url": "https://x.com/simplspark/status/2127027651840020867",
+        "author_handle": "simplspark",
+        "body_status": "text",
+        "quote_status": "extracted",
+        "replies_scope": {
+          "collected": 4,
+          "max": 5
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2010042119121957316",
+      "sourceUrl": "https://x.com/thedankoe/status/2010042119121957316",
+      "capturedAt": "2026-12-16T01:55:30.001000+00:00",
+      "createdAt": "2026-01-10T17:32:40.000Z",
+      "fullText": "If you have multiple interests, do not waste the next 2-3 years\n\nSociety made you think that having multiple interests was a weakness.\n\nGo to school.\n\nGet a degree.\n\nGet a job.\n\nRetire at some point.\n\nBut there is so much wrong with that sequence of events.\n\nWe don’t live in the Industrial Age anymore. Specializing in one skill is almost certain death. I feel like we all know by this point how dangerous mechanical living and siloed learning is for your psyche and soul. And people can feel that we’re going through a second renaissance. Your curiosity and love for learning are your advantages in today’s world, but there is something missing.\n\nFor the longest time, I learned and learned and learned. I was stuck in tutorial hell. Some may call it shiny object syndrome to point out your lack of focus. I got my dopamine from feeling smart, but my life didn’t change all that much. Honestly, I felt like I was just falling behind. I tried so many different things in college. I had dreams of doing my own thing... earning an income from something creative... but after spending 5 years “learning,” I was met with the reality that I had to get the best job I could find just so I could survive.\n\nThe missing piece was a vessel.\n\nA vessel that would allow me to channel all of my interests into meaningful work that I could earn a decent income from.\n\nIf you’ve ever felt guilty for not being able to pick one thing, if you’ve been told to niche down when your mind wants to expand, if you’ve wondered whether there’s a path you can take that doesn’t lead to the misery you see in everyone else’s eyes – this is the greatest time to be alive.\n\nHere are 7 of the most compelling ideas I could come up with. We’ll start by understanding why having multiple interests is a superpower in today's world, then I’ll give you practical steps to turn that into your life’s work. We have a lot to talk about, so I hope you’re here for the ride.\n\nI – The 3 ingredients of individual success & the death of the expert\n\nThe man whose whole life is spent in performing a few simple operations... generally becomes as stupid and ignorant as it is possible for a human creature to become. — Adam Smith\n\nFunny you say that Mr. Smith, because you created those people, and we’re still dealing with the backlash.\n\nSpecialization took over during industrialization because, in a pin factory, for example, one worker doing every step could make 20 pins a day. Then workers, each doing one step, could make 48,000.\n\nSo we built an entire world around this model.\n\nHumans became assembly lines working 9 to 5 because frankly, governments don’t serve the national interest, they serve their own interest. Corporations don’t serve the employees interest, they serve their own.\n\nSchools were designed to serve that interest. Their sole purpose was to create factory workers who were punctual and obedient.\n\nBut this is no way to live.\n\nIf you want to have specialized knowledge so that you could never run an operation, especially your own operation, then be dependent on schools for your education and jobs for your wage. Be duped into believing the promise that specialization is what makes a human valuable when it is clear that the system does not need you, specifically, to perform that task.\n\nIn lies the distinction.\n\nIf pure specialization makes people stupid and dependent, what makes an individual smart and sovereign?\n\nThree ingredients: Self-education, self-interest, self-sufficiency.\n\nSelf-education is clear, because if you want to achieve a result different from that of traditional education, you must direct your own learning.\n\nSelf-interest raises some flags. It sounds selfish and short-sighted, which many people view as bad without thinking through it, but it simply means “concern with one’s own interest,” because the only other option is to serve the interest of the organizations that compose society as it is, which we’ve discussed. In other words, follow your interest, because your interest can very well benefit others in a selfless way - depending on your level of cognitive and moral development. Oh, and by the way, indulging in short-lived pleasures (cheap dopamine) is usually not your interest, but the interest of corporations that benefit from your mindlessness.\n\nThe truly selfish person, in Ayn Rand’s view, is a self-respecting, self-supporting human being who neither sacrifices others to himself nor sacrifices himself to others. This rejects both the predator and the doormat.\n\nSelf-sufficiency is the refusal to outsource your judgment, learning, and agency. If self-education is the engine and self-interest is the compass, self-sufficiency is the foundation that prevents your life direction from being hijacked by another force. They collaborate, but are not fully dependent.\n\nThe generalist emerges naturally from this triad.\n\nSelf-interest motivates self-education.\n\nYou learn because it genuinely serves your flourishing, not because someone assigned it.\n\nSelf-education enables self-sufficiency.\n\nYou can only be sovereign over domains you understand.\n\nSelf-sufficiency clarifies self-interest.\n\nWhen you’re not dependent on others’ interpretations, you can actually perceive what serves you. Most people pursue multiple interests as an escape from their work. When your interests become your work, or your life’s work, most of them start to filter out.\n\nWhen we look at every CEO, founder, or creative that we actually admire, they are generalists.\n\nThey understand enough about marketing to direct it, enough about product to build it, and enough about people to lead them. But they also need to direct the ship. They need to learn and adapt when circumstances change.\n\nMore importantly, they understand that ideas across domains complement each other and create a unique way of viewing the world, which allows them to catch novel ideas from the aether and translate them into market value.\n\nWhen we look at where the world is today, and if you understand the opportunities available to singular individuals, not just leaders, you will find that the options you have as a natural polymath are extensive. It should spark an immense amount of excitement in you.\n\nII – You are living through the second renaissance, take advantage of it\n\nStudy the science of art. Study the art of science. Develop your senses—especially learn how to see. Realize that everything connects to everything else. — Leonardo da Vinci\n\nThe ultimate moat, or the final competitive edge worth paying for, in my opinion, is an opinion.\n\nA perspective that only you can see, because the uniqueness of your life experience created it. That may just be the last thing anyone else can replicate.\n\nAnd since that’s always been the case, why not prioritize that now? Especially when automation is at our doorstep?\n\nBut how do you prioritize it? How do you develop it?\n\nBy pursuing multiple interests and building something with them.\n\nYou see, every interest you’ve ever pursued leaves behind a residue. Every interest increases the number of connections that can be made. Every interest expands and increases the complexity of how you model and interpret reality. The more complex your model of reality, the more problems you can solve, opportunities you can see, and value you can create. Specialism completely halts this process, and your shiny object syndrome has been trying to tell you this whole time.\n\nFrom birth until now, you are cultivating a way of seeing things that others can’t. A way of seeing things that AI can only think if you tell it what to think.\n\nA person who studied psychology and design sees user behavior differently from the pure designer. A person who learned sales and philosophy closes deals differently than the pure salesman. A person who understands fitness and business builds health companies that MBAs can’t comprehend.\n\nYour edge lies more in intersection than it does in expertise.\n\nThis is the exact pattern we see in the Renaissance that is coming back with a much stronger force now.\n\nConsider what made it possible...\n\nBefore the printing press, knowledge was scarce.\n\nBooks were copied by hand. A single text could take a scribe months to reproduce. Libraries were rare. Literacy was rarer. If you wanted to learn something outside your trade, you either had access to a monastery or you didn’t learn it.\n\nThen Gutenberg changed everything.\n\nWithin 50 years, 20 million books flooded Europe. Ideas that once took generations to spread now moved in months. Literacy exploded. The cost of knowledge collapsed.\n\nFor the first time in history, a person could realistically pursue multiple domains of mastery in a single lifetime.\n\nThe Renaissance was the result.\n\nDa Vinci didn’t pick one thing. He painted, sculpted, engineered, studied anatomy, designed war machines, and mapped the human body. Michelangelo was a painter, sculptor, architect, and poet.\n\nUnique minds are finally free to operate the way they are supposed to.\n\nThey were supposed to cross disciplines, synthesize connections, and follow curiosity wherever it led, but most of us never realized that.\n\nThe printing press was the catalyst for a new type of person to emerge. A person who could learn anything, combine everything, and create what no specialist ever could.\n\nIf you enjoy these letters, I send them out 1-2x a week. \nJoin here (https://letters.thedankoe.com/) \n if you want to be notified when they go out (because the algorithm probably won't show you them).\n\nIII – How to turn multiple interests into a lucrative way of life\n\nThere are a few things we know so far:\n\nYou have multiple interests but feel like you can’t keep learning forever\n\nYou have a love for interest-based self-education but have to carve out time outside of your career to do it\n\nYou understand the need to become self-sufficient but you feel like you don’t have value worth paying for, yet\n\nYou need to be able to adapt fast because we don’t know what the future of work looks like\n\nThe question then is, how do we combine all of these things into one way of life?\n\nHow do we combine learning and earning into something you can do for work?\n\nI’ll try to make this as logical as I can.\n\nTo make money from your interests, you need other people to become interested in them too. That part is trivial. If you became interested in something, other people can too, you simply must learn to persuade.\n\nFurther, you need a way for them to pay you. In this context, that usually means you need to sell a product, because you probably aren’t going to find a job that allows you to express your interests, and investing in stocks or real estate (to any effective degree) requires a good amount of capital.\n\nIn other words, you need attention.\n\nAttention is one of the last moats.\n\nBecause when anyone can write anything or build any software, which ones are going to win? The ones that people know about. You can have the greatest product in the world, but if nobody knows about it, the person who can capture and hold attention will run laps around you.\n\nAs an aside, and if you’ve been keeping up with the tech space, no, I don’t think everyone will just “build their own software.” Most people don’t even spend 20 minutes cooking their own food. They would rather pay a few bucks for Uber Eats. And people have their own things they want to spend their time on.\n\nBack to the point:\n\nYou need to become a creator.\n\nNow, before you cringe and leave, I don’t exactly mean becoming a content creator (well… it’s complicated).\n\nI mean that the solution to stop creating for someone else because you need them to give you a paycheck is to create for yourself.\n\nHumans, by nature, are creators who were convinced that being a machine would lead to the American Dream. We are tool builders at our core. We thrive in any niche because we create solutions to problems. If a lion were put in Alaska, it would not build shelter and clothing. It would die. A lion belongs in its own niche.\n\nThe thing is, every business is a media business now. And remember, you need attention. Where is the attention? Mostly on social media until the next attention preference platform comes around - you’ll need to adapt at that point. So yes, if you have multiple interests, it would be wise to become a “content creator,” but it may be easier to think of social media as a mechanism to get your interests in front of other people. It is one piece of the puzzle to do independent work.\n\nPlus, that covers all of our bases.\n\nYou love learning? Great, reframe it as “research” and now that’s literally your main job. Most of the things I write about simply come from me learning about my interests and treating social media like I’m “taking notes in public.”\n\n(You’re already spending time learning, now just spend that time learning in public and boom you have the foundation of a business).\n\nYou need to become self-sufficient? Well, you’d need a business to do that, and every business needs to attract customers, and you probably don’t give two f*cks about paid ads, SEO, or any other form of marketing. This is what trips many people up because they are only used to doing one specialized task within a business as an employee.\n\nYou need to be able to adapt? Amazing, you can build and launch new products to your audience as fast as you can build them. I have a solid audience, and if my next product were to fail, I have people who would be willing to invest, be a part of the team, or support the next product. You can build your little SaaS company, but if you don’t have distribution, you are putting in marathons of extra leg work into getting capital, finding talent, and getting things off the ground.\n\nNo other job or business model allows you to do just that with so much freedom.\n\nBut how do you actually start building it?\n\nHow do you tie all of this together?\n\nIV – How to turn yourself into a business\n\n (https://x.com/thedankoe/article/2010042119121957316/media/2010036069417529347) \n\nIt’s unfortunate that “entrepreneurship” and “business” have become dirty words that make people think they aren’t qualified to take that path, so much so that when an opportunity comes up, they don’t even notice it.\n\nIf you’ve ever helped someone with your interests, you’re qualified to start a business.\n\nThey no longer require upfront capital. They are not reserved for unethical elites. They are not only for people who want to make a lot of money. And they are not only for talented or special people.\n\nThe reality is that entrepreneurship is in our nature. It is modern survival. We are wired to create and distribute value to a tribe of like-minded people. We are wired to hunt, explore the unknown, seek novelty, and never stagnate. Psychologically, this is the most enjoyable way of life, even if there are low periods, because those are what allow the (non-artificial) highs to exist.\n\nFurther, the barrier of entry has collapsed.\n\nAll you really need is a laptop and internet connection.\n\nDistribution is now free thanks to social media (well, not free, but skill-based, which can be expensive in time). Anyone can post an idea that reaches millions, and if they have a product, those millions of eyes can result in millions of dollars if you know what you’re doing, and that’s a big if. Most people just love becoming really good at an interest or skill that doesn’t directly impact their success, potentially because they’re afraid of it.\n\nTools and technology now handle what used to require teams of people. You have access to AI and a plethora of useful software.\n\nNow, there are 2 paths you can take to start.\n\nPath 1) Skill-Based\n\nThis is what dominated the internet for the longest time. You “learn a marketable skill.” You teach that skill through content. Then you sell a product or service related to that skill.\n\nThe limitation here is the limitation of being a specialist. It is one-dimensional. You put yourself in a box. You “niche down” because you were told it is more profitable, and since you’re chasing profit over interest, you tend to build yourself into a second 9-5 where you do work you don’t care about for people you don’t care about.\n\nPath 2) Development-Based\n\nThe creators that win right now are those without a niche they can be pinned down to. Typically, they are focused on one of the 4 eternal markets: health, wealth, relationships, happiness. Or even all of them. Technically, everyone’s niche is self-actualization, they are just all taking infinitely unique paths to get there.\n\nThey pursue your own goals (brand).\n\nThey teach what you learn (content).\n\nThey help others achieve the goal faster (product).\n\nFor those with multiple interests, I obviously recommend this path, because it goes a bit deeper.\n\nFirst, when you take this path, you are also taking the first path. Because building your brand, content, and product requires you to become good at all of the relevant marketable skills, so even if you fail, you have something worth paying for. You are building your business, and you can help others with a specific part of theirs if you are good at it.\n\nSecond, it flips the traditional model on its head.\n\nYou don’t create a customer avatar so that you can niche down and only focus on that. You turn yourself into the customer avatar.\n\nThat makes things much more palatable.\n\nYou pursue your goals in life and develop yourself → you have already validated the usefulness of what you will offer → you help the past version of yourself reach that same goal.\n\nDon’t be a YouTube creator.\n\nDon’t be a personal brand.\n\nDon’t be an influencer.\n\nBe you. But in a place where your work can be discovered, followed, and supported. Right now and for the foreseeable future, that’s on the internet.\n\nJordan Peterson (or others like him) isn’t a “content creator,” even though that’s how it seems on the surface.\n\nHe goes on tours, writes books, leverages social media as a base, and uses all of the tools at his disposal to spread his life’s work. He isn’t worried about the latest content idea trend. His mind outperforms any of those myopic growth strategies. The quality of his ideas is what sets him apart and changes people’s lives (regardless of your opinion on Peterson).\n\nWith that, I want to provide a different perspective on brand, content, and product. That way you can use this as a vessel for your life’s work.\n\nV – Brand is an environment\n\nStop thinking of your brand as a profile picture and social media bio.\n\nBrand is an environment where people come to transform.\n\nBrand is the little world you are inviting others into.\n\nBrand isn’t illustrated when a reader first visits your profile.\n\nBrand is the accumulation of ideas in your reader’s mind after 3-6 months of following you.\n\nYou illustrate your worldview, story, and philosophy for life across every single touchpoint. Your banner, profile picture, bio, link in bio, landing page design, pinned content, posts, threads, newsletters, videos, and the rest.\n\nIn other words, your brand is this:\n\n (https://x.com/thedankoe/article/2010042119121957316/media/2010035936432934912) \n\nYour brand is your story.\n\nIt would help to spend a day writing out where you came from, the “low” points of your life, the experiences you’ve had and skills you’ve acquired, and how those things have helped you the most.\n\nWhen you’re thinking of ideas, content, or products, you should filter them through your story. This doesn’t mean you have to talk about yourself all the time. It means you have to align what you’re saying so that your brand is cohesive.\n\nThe difficult part is realizing that your story is worth telling, even if you think it’s boring or haven’t reflected on your growth.\n\nThe point:\n\nYour bio and profile picture do not matter. There are literal people with one word in their bio and a singular color for their profile picture.\n\nMy recommendation:\n\nMake a list of 5-10 people you respect online\n\nLook at their profile picture, bio, and content\n\nTake mental note of patterns between them\n\nStart formulating what you should do for your own brand, with your own little spin\n\nIn all honesty, I wouldn’t overcomplicate this or even worry about it. Your brand will take shape as you start writing content. We could even say that brand is content, so we need to get that right.\n\nThis article on the \ncontent ecosystem to build your own (https://letters.thedankoe.com/p/how-to-build-a-world-the-2-hour-content?lli=1) \n world may help.\n\nVI – Content is novel perspectives\n\nThe internet is a fire hose of information.\n\nAI is only adding more noise.\n\nThat means trust and signal are more important than ever.\n\nIn my opinion, the guiding light for your content should be to curate the best possible ideas in one place. Your brand is a collection of all the ideas you care about, in your own words, under one account on the internet.\n\nIf you have any plans to do podcasts or public speaking, notice how the best speakers always have 5-10 of their best arguments or ideas top of mind. They repeat these over and over and that’s how they build influence. If you don’t have a set of those 5-10 ideas, then you won’t be as impactful as you could be. Writing a truckload of content is how you discover those ideas.\n\nOnce the “idea density” of your content increases with time and effort, that’s what creates a brand worth following and paying for.\n\nThe goal of curating ideas to include under your brand should fall at the intersection of:\n\nPerformance – the ideas have the potential to “do well.” This is the measure of how much other people will care.\n\nExcitement – the ideas give you a sense of excitement to write about them. This is the measure of how much you care.\n\nArt and business.\n\nMetrics and performance shouldn’t determine everything, but they do mean something.\n\nStep 1) Build an idea museum\n\nThe secret of most creatives you love is that they keep a ruthless curation of notes, ideas, and sources of inspiration.\n\nIn other words, they have a “swipe file,” as marketers call it.\n\nYou can use \nEden (https://eden.so/) \n (if you have access), Apple Notes, Notion, or whatever else you want, but I want to make this very clear:\n\nYou need somewhere to jot down ideas as soon as they come to mind.\n\nThis is a critical habit.\n\nWhenever you find an idea that is useful, either now or in the near future, write it down. You don’t need content pillars or 2-3 topics to talk about. The ideas you curate should simply be important to you. That alone means they are relevant to a specific niche of a person: you. However, you can create a \ncontent map (https://letters.thedankoe.com/p/the-content-map-how-to-never-run) \n if you’d like.\n\nI don’t care how you structure this. It can be a neat and organized set of documents, or it can be a messy running note without structure. The habit matters more than the format.\n\nYou gauge performance by glancing at the likes, views, or general engagement of a post to see if it has the potential to resonate. If the idea falls flat or does worse than their other content, it probably won’t do well for you.\n\nYou gauge excitement by noticing when you feel as if you are wasting something valuable if you don’t write it down.\n\nStep 2) Curate based on idea density\n\nHow do you start filling your idea museum?\n\nYou need 3-5 sources of information that have high idea density.\n\nWhen I say “idea density,” I mean an idea that is high signal.\n\nIt’s difficult to explain how to find something that is high signal, because that is subjective. It’s dependent on your level of development (what’s useful for you), your audience’s level of development (what’s useful for them), and your translation from one to another.\n\nThe most basic piece of advice could be the most valuable thing in the world for someone else, but it may seem like common knowledge to you.\n\nWith time, you will tune your own signal-to-noise ratio by seeing what ideas resonate with your audience and which don’t.\n\nThe most idea-dense sources of information:\n\nOld or little-known books – I have 5 books that I reread over and over again because the ideas are so good. These are where the timeless principles live, untouched by trends.\n\nCurated blogs, accounts, or books – Blogs like Farnam Street curate the best ideas from modern intellectuals. Accounts like Navalism curate Naval’s best ideas. Books like The Maxwell Daily Reader have one of Maxwell’s best ideas one day at a time for a year. These do a lot of the heavy lifting for you, allowing you to pick and choose the best of the best.\n\nHeavy-hitting social accounts – I have a list of maybe 5 social accounts that always post great ideas. If I don’t have something to write about, I’ll scroll through their page and find something I have an opinion on and write about that.\n\nFinding these sources takes a few months of discovery. But the result of maintaining an idea museum of dense ideas leads to you creating idea-dense content.\n\nYour idea museum becomes a representation of the mind you are attempting to create.\n\nThat’s the ultimate goal.\n\nTo have a library of content so good that people can’t help but open your emails, turn on post notifications, share your ideas with friends, and think about your ideas often.\n\nYou become a curator of ideas that people wouldn’t even think to ask AI for, and that people would never come across organically.\n\nThat’s how you become less dependent on the algorithm for your success.\n\nStep 3) Write 1 idea 1000 different ways\n\nBecoming a good writer or speaker isn’t only about the idea, but how the idea is articulated.\n\nThe idea does a lot of the heavy lifting, but the structure is what makes it engaging, unique, and impactful.\n\nLet me show you what I mean.\n\nTake this post structure:\n\nOne pattern I’ve noticed in happy people: They’re obsessive about maintaining their mental clarity.\n\nThe idea here is that happy people maintain their mental clarity.\n\nThe structure is formatted in 2 parts: a hook in the form of an observation, and the delivery of what the observation is.\n\nIt seems simple, but the difference in the structure of an idea can make all the difference.\n\nNow, if I take the same idea but use a “list” structure:\n\nHappy people are clear-minded people:\n\n– They take time for rest\n– They focus on one singular goal\n– They ruthlessly eliminate distractions\n\nIn other words, happy people are obsessive about maintaining their mental clarity.\n\nSame idea. Different structure. Different impact.\n\nIf you wanted to, you could practice writing the same idea with every single post structure you come across.\n\nHere’s how to practice this:\n\nFirst, break down 3 ideas into their structure.\n\nChoose 3 posts from your idea museum that resonated with you. Then, try to break down each part of the idea and write why it works.\n\nIf you don’t have experience with content psychology, that’s okay. You learn it as you practice.\n\nThis is the perfect time to employ AI for help. Try this prompt for each post:\n\nDo a comprehensive analysis on this social post. The overall idea, how the sentences are structured, and choice of words. Analyze why people engage with it, why it works so well, what psychological tactics are being used, and how I can replicate this style step-by-step with my own ideas.\n\nThen paste the post below the prompt.\n\nI’d recommend Claude as the model to use for this over ChatGPT or Gemini.\n\nContinue doing this for any idea you find along your journey that you want to incorporate as part of your writing style. You can use this for videos as well, not just posts.\n\nSecond, rewrite 3 ideas with different structures.\n\nGo back to your idea museum and choose one idea you didn’t use in step one.\n\nThen, try rewriting that idea with the 3 post structures you just broke down.\n\nThis is how you develop range.\n\nThis is how you stop staring at blank screens.\n\nThis is how you turn one idea into a week’s worth of content.\n\nWhy are we doing this?\n\nWell, you now have all of the secrets to creating content that stands out and coming up with good ideas.\n\nSeriously, those are the secrets. Any results that come from them are a matter of practice.\n\nVII – Systems are the new product\n\nOkay, this is getting long so I’m going to speed things up.\n\nAnd I have an entire guide on \ncreating your first product here (https://letters.thedankoe.com/p/mega-guide-how-to-create-your-first) \n... so don’t want to be redundant.\n\nAt this point in time, we are in a systems economy.\n\nPeople don’t want a solution to their problems.\n\nThey want your solution to their problems.\n\nThere are tons of writing products out there, so what’s different about my 2 Hour Writer product, as an example? Or even Eden, the software that I’m building that could “easily be replaced by Google Drive or Dropbox,” according to super smart people who have definitely built successful products in the YouTube comments?\n\nThey’re systems that I created by getting results for myself.\n\n2HW doesn’t teach a bunch of academic writing nonsense that doesn’t help you achieve our shared vision of living a creative and meaningful life.\n\nI had a few problems:\n\nI had trouble having an endless source of content ideas.\n\nI didn’t want to waste a ton of time creating content for all different platforms.\n\nSo, I started experimenting with my own system.\n\nMy goal for the system was clear: write all of the content I need to in under 2 hours a day. That way my audience growth is handled and I can focus on building better products and enjoying life.\n\nI started testing solutions to have more content ideas.\n\nI created swipe files, steps to generate ideas, and templates if I still couldn’t think of anything.\n\nI mapped out exactly what I was going to attempt to write each week: 3 posts a day, 1 thread a week, and 1 newsletter a week.\n\nDuring that process, I realized I could cross-post my writing to all social platforms (this is public, you can see it). I also realized that threads could be turned into carousels, and newsletters could be turned into YouTube videos.\n\nIf the system didn’t flow, I would try new things the next week.\n\nFrom there, I realized I could copy paste my newsletter to my blog, embed the YT video in that blog, promote my products in that blog, and turn that blog into more content ideas.\n\nThen, I could link that blog under my content each day.\n\nThis led to more newsletter subscribers, YouTube subscribers, and product sales.\n\nI realized that if everything I did was newsletter centric, that’s all I had to worry about for both growing my audience and promoting my products.\n\nThat’s how you stand out in a world of copy paste products.\n\nYes, it takes time and experience.\n\nBut the end result is so worth it.\n\nThat’s it for this letter.\n\nThank you for reading.\n\n– Dan",
+      "author": {
+        "handle": "@thedankoe",
+        "name": "thedankoe"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-8e25aaa71b09ab95179885652445c99cf90b9bb036da5ffed05439128a22414e.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-91b6da06a65b986db41d4410b6ffa4cd58a1859d5d64f4211fc0e56345a1634e.png",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-03a0478e027e746ce773303c5def7ac8a543d4aa1cbbfba2bdb3086118b04e42.png",
+          "alt": "Image"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://letters.thedankoe.com/",
+          "text": "Join here",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/thedankoe/article/2010042119121957316/media/2010036069417529347",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/thedankoe/article/2010042119121957316/media/2010035936432934912",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://letters.thedankoe.com/p/how-to-build-a-world-the-2-hour-content?lli=1",
+          "text": "content ecosystem to build your own",
+          "kind": "body"
+        },
+        {
+          "url": "https://eden.so/",
+          "text": "Eden",
+          "kind": "body"
+        },
+        {
+          "url": "https://letters.thedankoe.com/p/the-content-map-how-to-never-run",
+          "text": "content map",
+          "kind": "body"
+        },
+        {
+          "url": "https://letters.thedankoe.com/p/mega-guide-how-to-create-your-first",
+          "text": "creating your first product here",
+          "kind": "body"
+        }
+      ],
+      "stats": {},
+      "quoted": null,
+      "replies": [],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/thedankoe/status/2010042119121957316",
+        "observed_main_url": "https://x.com/thedankoe/status/2010042119121957316",
+        "author_handle": "thedankoe",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 0,
+          "max": 1
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2010751592346030461",
+      "sourceUrl": "https://x.com/thedankoe/status/2010751592346030461",
+      "capturedAt": "2026-12-16T01:55:27.971000+00:00",
+      "createdAt": "2026-01-12T16:31:52.000Z",
+      "fullText": "How to fix your entire life in 1 day\n\nIf you're anything like me, you think new years resolutions are stupid.\n\nBecause most people go about changing their lives in the completely wrong way. They create these resolutions because everyone else does – we create a superficial meaning out of status games – but they don’t meet the requirements for true change, which goes a lot deeper than convincing yourself you’re going to be more disciplined or productive this year.\n\nIf you're one of these people, I'm not here to talk down on you (I tend to be a bit harsh in my writing). I’ve quit 10x more goals than I’ve achieved. I think that should be the case for most people. But the fact that people try to change their lives and utterly fail almost every time holds true.\n\nHowever, as much as I think new years resolutions are stupid, it’s always wise to reflect on the life you hate so you can launch yourself toward something that much better, as we will discuss.\n\nSo whether you want to start the business, transform your body, or take the risk toward a more meaningful life without quitting after 2 weeks, I want to share 7 ideas you probably haven’t heard before on behavior change, psychology, and productivity so you can do just that in 2026.\n\nThis will be comprehensive.\n\nThis isn’t one of those letters that you read through and forget about.\n\nThis is something you will want to bookmark, take notes on, and set aside time to think about.\n\nThe protocol at the end (to dig deep into your psyche and uncover what you truly want in life) will take about a full day to complete, with effects that last far longer than that.\n\nLet’s begin.\n\nI – You aren’t where you want to be because you aren’t the person who would be there\n\nWhen it comes to setting big goals, people tend to focus on one of the two requirements for success:\n\nChanging your actions to make progress toward the goal (least important, second order)\n\nChanging who you are so that your behavior naturally follows (most important, first order)\n\nMost people set a surface-level goal, hype themselves up to remain disciplined for the first few weeks, then go back to their old ways without much struggle, because they were trying to build a great life on a rotting foundation.\n\nIf this doesn’t make sense, let’s run through an example.\n\nThink of somebody successful. It can be a bodybuilder with a great physique, a founder/CEO worth hundreds of millions, or a charismatic dude who can chat up a group without a shred of anxiety entering his mind.\n\nDo you think the bodybuilder has to “grind” to eat healthy? Does the CEO have to discipline themselves to show up and lead the team? To you, it may seem like that on the surface, but the truth is that they can’t see themselves living any other way. The bodybuilder has to grind to eat unhealthily. The CEO has to force themself to lie in bed past their alarm clock, and they hate every second of it (there is nuance here, just entertain me for a second).\n\nTo some people, my own lifestyle seems a bit extreme and disciplined. To me, it’s natural, and I don’t say that to contrast it with any other kind of lifestyle. I simply enjoy living this way. When my mom tells me that I should take a break, go out, and have some fun... I hold my tongue from telling her, “If I weren’t having fun, why would I be doing what I’m doing?”\n\nThis next sentence may sound simple, but it is baffling how many people don't get it.\n\nIf you want a specific outcome in life, you must have the lifestyle that creates that outcome long before you reach it.\n\nIf someone says they want to lose 30 pounds, I often don’t believe them. Not because I don’t think they are capable, but because there are too many times when that same person says, “I can’t wait until I'm done losing weight so I can start to enjoy life again.” I hate to break it to you, but if you don’t adopt the lifestyle that led to you losing the weight, for life, and find a reason with a higher gravitational pull than the one tying you to your previous ways, then you will go straight back to where you started, and you can unhappily say that you wasted the resource you will never get back: time.\n\nWhen you truly change yourself, all of your habits that don’t move the needle toward your goal become disgusting, because you have a deep and profound awareness of what kind of life those actions compound into. You are okay with your current standards because you are not fully aware of what they are or what they lead to. We will discuss how to uncover this, but we need to build up to that.\n\nYou say you want to change. You say you want to “become financially free” and “get healthy,” but your actions show otherwise for a reason. And it goes a lot deeper than you think.\n\nII – You aren’t where you want to be because you don’t want to be there\n\nTrust only movement. Life happens at the level of events, not of words. Trust movement.\n\n– Alfred Adler\n\nIf you want to change who you are, you must understand how the mind works so that you can start to reprogram it.\n\nThe first step to understanding the mind is to understand that all behavior is goal-oriented. It's teleological. When you think about it, this is kinda obvious, but when we dig into it, most people don’t want to hear it.\n\nYou take a step forward because you want to reach a certain location.\n\nYou scratch your nose because you want to make the itch go away.\n\nThose ones are clear, but most of the time, your goals are unconscious. You may not realize that when you sit on the couch in the middle of the day, you are trying to burn time before your next responsibility, as one simple example.\n\nOn an even more unconscious and complex level, you pursue goals that can harm you, but you justify your actions in a way that is socially acceptable and doesn’t make you seem like a loser.\n\nAs an example, if you can’t stop procrastinating your work, you may justify it with the fact that you “lack discipline,” but in reality, you are attempting to achieve a goal like you always are. In this case, that goal could be to protect yourself from the judgment that comes from finishing and sharing your work.\n\nIf you say you want to quit your dead-end job, but stay in it without any real reason, you may start to think you don’t have enough courage, or that you were never really a “risk taker,” but the truth is that you are pursuing the goal of safety, predictability, and an excuse to not look like a failure to everyone else in your life who sees working a dead-end job as a sign of success.\n\nThe lesson here is that real change requires changing your goals.\n\nI don’t mean setting some surface-level goal because the act of doing that serves an unconscious goal that is actually harming you. That’s been ran through enough in the productivity space. I mean changing your point of view. Because that’s what a goal is. A goal is a projection into the future that acts as a lens of perception which allows you to notice information, ideas, and resources that aid in you achieving that goal.\n\nNow let’s dig a bit deeper, because if you don’t understand this, it only becomes more difficult to get out.\n\nI send out letters like these 1-2x a week. If you don’t want to miss them, \njoin here. (https://letters.thedankoe.com/) \n You can also read my book free, other letters, etc.\n\nIII – You aren’t where you want to be because you’re afraid to be there\n\nThe important thing for you to remember is that it does not matter in the least how you got the idea or where it came from. You may never have met a professional hypnotist. You may never have been formally hypnotized. But if you have accepted an idea - from yourself, your teachers, your parents, friends, advertisements, from any other source - and further, if you are firmly convinced that idea is true, it has the same power over you as the hypnotist’s words have over the hypnotized subject.\n\n– Maxwell Maltz\n\nHere’s how you’ve become who you are today, and how you will become who you will be tomorrow. This is the anatomy of identity:\n\nYou want to achieve a goal\n\nYou perceive reality through the lens of that goal\n\nYou only notice “important” information and ideas that allows you to achieve that goal (learning)\n\nYou act toward that goal and receive feedback that you are progressing toward it\n\nYou repeat that behavior until it becomes automatic and unconscious (conditioning)\n\nThat behavior becomes a part of who you think you are (”I am the type of person who...”)\n\nYou defend your identity to maintain psychological consistency\n\nYour identity shapes new goals, restarting the cycle, and if that identity is disadvantageous toward a good life, this gets bad very quick\n\nThe unfortunate reality is that you must break the cycle between steps 6 and 7, but this process starts when you are a child.\n\nYou have the goal of survival.\n\nYou are dependent on your parents to teach you how to survive. You had to conform. And since the way most people teach is through reward and punishment, unless you adopt their beliefs and values, you will be punished. You don’t actually think for yourself until you see through this.\n\nBut your parents have also gone through this process throughout their entire lives. That’s where it can get dangerous. Your parents, unless they broke the pattern themselves, were conditioned by the culturally accepted ideas of success from the Industrial age. They also carry the best and worst conditioning from their parents and their parents’ parents.\n\nTo take it a layer deeper, once you fulfill your physical survival needs (which is quite easy to do in today’s world, you’re practically born into safety), you start to survive on the conceptual or ideological level. You may not try to protect and reproduce your body, but you absolutely protect and reproduce your mind. It’s not difficult to see the war of ideas on the internet, and the participants are individual and group identities.\n\nWhen your body feels threatened, you go into fight or flight.\n\nWhen your identity feels threatened, the same thing happens.\n\nIf you are heavily identified with a political ideology (by the process we talked about just before), you will feel threatened when someone challenges your beliefs. You literally feel the stress. You feel, emotionally, like you were just slapped in the face. Since most people don’t analyze their emotions for truth, you tend to get stuck in echo chambers and double down on claims that harm yourself and others.\n\nIf you were raised in a religious household, and did not think for yourself, you will fight and attack others who threaten your psychological safety within that little bubble.\n\nThe same thing happens when you unconsciously see yourself as a lawyer, a gamer, or somebody else who would not take the actions to achieve a better life.\n\nIV – The life you want lies within a specific level of mind\n\nThe mind evolves through predictable stages over time.\n\nWhen you’re born, you’re like a little survival sponge that absorbs whatever beliefs you can (which are heavily dictated by your culture) so that you can feel safe and secure. And if you don’t be careful, your mind may crystalize and it may make it difficult to live a meaningful life.\n\nThis has been documented enough in models like Maslow’s Hierarchy, Greuter’s stages of ego development, Spiral Dynamics, and Integral Theory, each building off of one another, but it’s also not difficult to observe in society.\n\nI’ve talked about these many times, and synthesized them into my own \nHuman 3.0 model (https://letters.thedankoe.com/p/human-30-a-map-to-reach-the-top-1?lli=1) \n with various AI prompts to uncover your level of development and a path forward (open in a tab to read after if you'd like), but here’s the 80/20 of the 9 stages of ego development as a refresher (because repetition helps reveal things you didn’t notice before, and there are new people reading these letters):\n\n (https://x.com/thedankoe/article/2010751592346030461/media/2010746308500631553) \n\nImpulsive — No separation between impulse and action. Black and white thinking. I.e. A toddler hits when angry because the feeling and the behavior are the same thing.\n\nSelf-Protective — The world is dangerous and you learn to look out for yourself. I.e. A kid learns to hide report cards, lie about chores, and figure out what adults want to hear.\n\nConformist — You are your group and its rules feel like reality itself. I.e. Someone who genuinely cannot fathom why anyone would vote differently than their family or group.\n\nSelf-Aware — You notice you have an inner life that doesn’t match the exterior. I.e. Sitting in church and realizing you’re not sure you believe what everyone around you seems to believe, but not knowing what to do with that feeling yet.\n\nConscientious — You build your own system of principles and hold yourself accountable to them. I.e. Leaving your family’s religion after careful study and adopting a personal philosophy you can defend, or building a career plan with clear milestones because you believe the right effort yields the right results.\n\nIndividualist — You see that your principles were shaped by context and start holding them more loosely. I.e. Realizing your political views have more to do with where you grew up than objective truth, or noticing that your ambitious career goals were really about earning your father’s approval.\n\nStrategist — You work with systems while aware of your own involvement in them. I.e. Leading an organization while actively questioning your own blind spots, or engaging in politics knowing your perspective is partial and shaped by bias you can’t fully see.\n\nConstruct-Aware — You see all frameworks, including your identity, as useful fictions. I.e. Holding your spiritual beliefs with metaphorically not literally, knowing the map is not the territory, or watching yourself play the role of “founder” or “thought leader” with a kind of gentle amusement.\n\nUnitive — Separation between self and life dissolves. I.e. Work, rest, and play feel like the same thing. There’s no one left who needs to become something, just presence responding to what arises.\n\nFor most people reading this, I would assume you hover between 4 and 8, which is a huge gap. Those closer to 8 are reading this are doing so to either learn something or pass time in a non-destructive way. Those closer to 4 are really looking for a change. You feel like you are meant for more, but you can’t make sense of everything yet, because there’s obviously a lot at play.\n\nThe good thing is, it doesn’t really matter what stage you are in, because moving through any of them follows a pattern.\n\nV – Intelligence is the ability to get what you want out of life\n\nThe only real test of intelligence is if you get what you want out of life.\n\n– Naval Ravikant\n\nThere is a formula for success.\n\nOne ingredient is agency.\n\nOne ingredient is opportunity (which many people like to mistake as “privilege” - because they the other ingredients).\n\nThe last ingredient is intelligence.\n\nIf you have high agency but low opportunity, it doesn’t matter how likely you are to act toward a goal, because it isn’t a goal that will bear much fruit.\n\nIf you have opportunity and agency but low intelligence, then you will never be fully able to benefit from that opportunity.\n\nFirst, we’ve talked about agency before here. In terms of opportunity, I can’t tell you to change your physical location, but if you don’t see the abundance of digital opportunity right in front of you, I don’t know what to tell you.\n\nWith that said, I want to focus on what intelligence is in the context of these two other ingredients and this letter. For that, we look to cybernetics.\n\nCybernetics comes from the greek word kybernetikos which means “to steer” or “good at steering.”\n\nIt’s also known as “the art of getting what you want.”\n\nSo, if Naval’s definition of intelligence is getting what you want out of life, understanding cybernetics helps you do that much faster.\n\nCybernetics illustrates the properties of intelligent systems.\n\nTo have a goal.\n\nAct toward that goal.\n\nSense where you are.\n\nCompare it to the goal.\n\nAnd act again based on that feedback.\n\n (https://x.com/thedankoe/article/2010751592346030461/media/2010747174431428608) \n\nYou can judge intelligence based on the system’s ability to iterate and persist with trial and error.\n\nA ship blown off course that corrects toward its destination. A thermostat sensing a change in heat and turning on. The pancreas excreting insulin after blood glucose spikes.\n\nWhat does this have to do with getting what you want out of life?\n\nEverything.\n\nActing, sensing, comparing, and understanding the system from a meta-perspective is fundamental to high intelligence (with the definition we are using here).\n\nHigh intelligence is the ability to iterate, persist, and understand the big picture. The mark of low intelligence is the inability to learn from your mistakes.\n\nLow-intelligence people get stuck on problems rather than solving them. They hit a roadblock and quit. Like a writer who fails to build a readership and quits because they lack the ability to try new things, experiment, and figure out a process that works for them (to think that there isn’t an effective process you can create is verifiably false, no matter your limiting beliefs, hence being low intelligence.)\n\nHigh intelligence is realizing any problem can be solved on a large enough timescale. The reality is that you can achieve any goal you set your mind to.\n\nIntelligence is realizing that there is a series of choices you can make which lead to achieving the goal you want. You understand that ideas are hierarchical and that you can’t go from papyrus to Google docs in one fell swoop. Even if that goal is impossible right now, you simply don’t have the resources – which may be invented over the next few years – to achieve that thing.\n\nWhen I talk about “goals,” and as I will continue repeating, I am not speaking from the typical lens of self-help, although that’s a helpful lens to adopt at times.\n\nI am speaking from the lens of teleology or the Greek kosmos – that everything serves a purpose. That everything is a part of a greater whole.\n\nGoals determine how you see the world.\n\nGoals determine what you consider “success” or “failure.”\n\nYou can try to “enjoy the journey,” but if you pursue the wrong goal, you will not enjoy it.\n\nYour mind is the operating system for reality.\n\nThat system is composed of goals.\n\nFor most people, those goals are assigned to them. Programmed like lines of code in your psyche.\n\nGo to school. Get the job. Get offended. Play victim. Retire at 65.\n\nA known path that doesn’t work.\n\nTo become more intelligent, you must:\n\nReject the known path\n\nDive into the unknown\n\nSet new, higher goals to expand your mind\n\nEmbrace the chaos and allow for growth\n\nStudy the generalized principles of nature\n\nBecome a deep generalist\n\nI understand this may not be the traditional definition of intelligence, but that sequence of steps leads to an extraordinary level of connections in your brain, leading to what we would observe as an intelligent person. Pair that with agency and you've got a winner.\n\nThat leads us into the next section perfectly.\n\nVI – How to launch into a completely new life (in 1 day)\n\nThe best periods of my life always came after a period of getting absolutely fed up with the lack of progress I was making.\n\nHow do you dig into your mind?\n\nHow do you become aware of your conditioning?\n\nHow do you reach profound insights and truths that change the trajectory of your life?\n\nThrough the simple, but often painful act of questioning.\n\nSomething that so few people do, and you can tell by how they speak or give their thoughts on a specific topic. Questioning is thinking, and very few people do it.\n\nI want to give you a comprehensive protocol that you can use every year to reset your life and launch into a season of intense progress. This protocol helps you ask the right questions.\n\nThese questions will cover the macro to the micro: where you want to be, what you need to do to get there, and what you can do immediately to start moving the needle toward that reality.\n\nThis will require one full day to complete, so I recommend you follow along with the exact protocol. You will need a pen, paper, and an open mind.\n\nWhen I observe patterns in people who successfully flip their identity, it happens fast after a build up of tension. Specifically, I’ve noticed 3 phases that people tend to go through.\n\nDissonance – They feel like they don’t belong in their current life, and become sufficiently fed up with their lack of progress.\n\nUncertainty – They don’t know what comes next, so they either experiment or get lost and feel worse.\n\nDiscovery – They discover what they want to pursue and make 6 years of progress in 6 months.\n\nSo, our goal with this protocol is to help you reach the point of dissonance, navigate through uncertainty, and discover what it truly is that you want to achieve, so much so that the clarity is overwhelming and distractions no longer hold their weight.\n\nThis protocol is structured so that it can be completed in one day. In the morning, you do a psychological excavation to uncover your own hidden motives. During the day, you prompt yourself with interrupts to keep you out of autopilot and contemplate your life. At night, you synthesize the insights into a direction you will start to move in tomorrow.\n\nI cannot guarantee that this will work for everyone, because I cannot guarantee that everyone reading this is in the right chapter of their own story that would make these points impactful. You can’t place the climax at the start of the book and expect it to be interesting.\n\nPart 1) Morning – Psychological Excavation – Vision & Anti-Vision\n\nFirst we must create a new frame, or lens of perception, for your mind to operate from.\n\nThis is like creating a new shell, leaving your old one, and slowly growing into it over time. It won’t feel like it fits at first. That’s a good thing.\n\nSet aside 15-30 minutes (the length of one YouTube video... you can do it) to think about and answer these questions. Do not attempt to outsource this contemplation to AI. I want you to break past the limiter that is on your mind. If you can’t answer these immediately, come back to them later.\n\nWhat is the dull and persistent dissatisfaction you’ve learned to live with? Not the deep suffering but what you’ve learned to tolerate. (If you don’t hate it, you will tolerate it)\n\nWhat do you complain about repeatedly but never actually change? Write down the three complaints you’ve voiced most often in the past year.\n\nFor each complaint: What would someone who watched your behavior (not your words) conclude that you actually want?\n\nWhat truth about your current life would be unbearable to admit to someone you deeply respect?\n\nThose questions are meant to make you aware of the pain in your current life. Now, we need to turn those into what I call an “anti-vision,” which is a brutal awareness of the life you do not want to live. That way, you can use that negative energy to aim your efforts in a positive direction and act from a place of intrinsic motivation.\n\nIf absolutely nothing changes for the next five years, describe an average Tuesday. Where do you wake up? What does your body feel like? What’s the first thing you think about? Who’s around you? What do you do between 9am and 6pm? How do you feel at 10pm?\n\nNow do it but for ten years. What have you missed? What opportunities closed? Who gave up on you? What do people say about you when you’re not in the room?\n\nYou’re at the end of your life. You lived the safe version. You never broke the pattern. What was the cost? What did you never let yourself feel, try, or become?\n\nWho in your life is already living the future you just described? Someone five, ten, twenty years ahead on the same trajectory? What do you feel when you think about becoming them?\n\nWhat identity would you have to give up to actually change? (”I am the type of person who...”) What would it cost you socially to no longer be that person?\n\nWhat is the most embarrassing reason you haven’t changed? The one that makes you sound weak, scared, or lazy rather than reasonable?\n\nIf your current behavior is a form of self-protection, what exactly are you protecting? And what is that protection costing you?\n\nIf you answered those truthfully, and if you are in the right chapter of your life, you will feel a deep sense of dis-ease and possibly disgust for how you are currently living. Now, we need to orient that energy in a positive direction. We need to create a minimum viable vision, because your vision is like a product. It starts out unclear, but with time and experience, it grows stronger and more potent.\n\nForget practicality for a minute. If you could snap your fingers and be living a different life in three years, not what’s realistic, what you actually want? What does an average Tuesday look like? Same level of detail as question 5.\n\nWhat would you have to believe about yourself for that life to feel natural rather than forced? Write the identity statement: “I am the type of person who...”\n\nWhat is one thing you would do this week if you were already that person?\n\nAnswer all of those first thing in the morning tomorrow.\n\nPart 2) Throughout The Day – Interrupting Autopilot – Breaking Unconscious Patterns\n\nThese journaling exercises are cute, but we want real change.\n\nFrankly, that’s not going to happen if you don’t break the current unconscious patterns that are keeping you the same.\n\nThroughout the day, I want you to contemplate on everything you journaled in part one. Beyond that, I don’t want you to forget to contemplate. Please take this seriously. You aren’t going to change by doing the same thing for the rest of your life. You need to consciously force a pattern break.\n\nTake the time right now to create reminders or calendar events in your phone. Include the question in the reminder or event so that you can immediately start thinking about it.\n\nThe more random and non-conflicting with your schedule there are, the better.\n\n11:00am: What am I avoiding right now by doing what I’m doing?\n\n1:30pm: If someone filmed the last two hours, what would they conclude I want from my life?\n\n3:15pm: Am I moving toward the life I hate or the life I want?\n\n5:00pm: What’s the most important thing I’m pretending isn’t important?\n\n7:30pm: What did I do today out of identity protection rather than genuine desire? (Hint: it’s most things you do)\n\n9:00pm: When did I feel most alive today? When did I feel most dead?\n\nTo add a bit more fuel to the fire, schedule these questions during times where you are either commuting, walking, or lying around.\n\nWhat would change if I stopped needing people to see me as [the identity you wrote in question 10]?\n\nWhere in my life am I trading aliveness for safety?\n\nWhat’s the smallest version of the person I want to become that I could be tomorrow?\n\nPart 3) Evening – Synthesizing Insight – Entering A Season Of Progress\n\nIf you followed that process, I would be surprised if you didn’t have at least one profound insight that could alter the course of your life. Now, we need to make those known, integrate them into who we are, and act on them to begin solidifying our journey to a new level of mind.\n\nAfter today, what feels most true about why you’ve been stuck?\n\nWhat is the actual enemy? Name it clearly. Not circumstances. Not other people. The internal pattern or belief that has been running the show.\n\nWrite a single sentence that captures what you refuse to let your life become. This is your anti-vision compressed. It should make you feel something when you read it.\n\nWrite a single sentence that captures what you’re building toward, knowing it will evolve. This is your vision MVP.\n\nLastly, we need to create goals.\n\nAgain, these aren’t goals that you set for the sake of achievement, because goals are just projections. They are unreliable and make you feel bound to something that will inevitably change. Instead, think of goals as a point of view. A lens that you can exchange to enter the right state of mind to perform the action that will lead away from the life you don’t want. Do not worry about some kind of finish line, because as we will find, it doesn’t exist. Enjoyment is found in progress.\n\nOne-year lens: What would have to be true in one year for you to know you’ve broken the old pattern? One concrete thing.\n\nOne-month lens: What would have to be true in one month for the one-year lens to remain possible?\n\nDaily lens: What are 2-3 actions you can timeblock tomorrow that the person you’re becoming would simply do?\n\nThat was a lot.\n\nHopefully it was helpful.\n\nBut we have one last piece to lock it all in.\n\nStick with me.\n\nVII – Turn Your Life Into A Video Game\n\nThe optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy—or attention—is invested in realistic goals, and when skills match the opportunities for action. The pursuit of a goal brings order in awareness because a person must concentrate attention on the task at hand and momentarily forget everything else.\n\n– Mihaly Csikszentmihalyi\n\nYou now have all of the components that lead to a good life.\n\nNow, it may be helpful to organize all of your insights into one coherent plan. Pull out a new page and write down these 6 components:\n\nAnti-vision – What is the bane of my existence, or the life I never want to experience again?\n\nVision – What is the ideal life that I think I want and can improve as I work toward it?\n\n1 year goal – What will my life look like in 1 year time, and is that closer to the life I want?\n\n1 month project – What do I need to learn? What skills do I need to acquire? What can I build that will move me closer to the one year goal?\n\nDaily levers – What are the priority, needle-moving tasks that bring my project closer to completion?\n\nConstraints – What am I not willing to sacrifice to achieve my vision from the ground up?\n\nWhy is this so powerful?\n\nBecause these components literally create your own little world. If you are meant to pursue this hierarchy of goals at this stage of your life, you will have no other option but to become obsessed. You will feel the pull to something greater. You will not see anything else as an option.\n\nYou turn your life into a video game.\n\nBecause games are the poster child for obsession, enjoyment, and flow states. They have all the components that lead to focus and clarity, so if we reverse engineer what those components are, we can live in a state of deeper enjoyment, less distractions, and more success.\n\nYour vision is how you win. At least until the game evolves.\n\nYour anti-vision is what’s at stake. What happens if you lose or give up.\n\nYour 1 year goal is the mission. This is your sole priority in life.\n\nYour 1 month project is the boss fight. How you gain XP and acquire loot.\n\nYour daily levers are the quests. The daily process that unlocks new opportunities.\n\nYour constraints are the rules. The limitations that encourage creativity.\n\nAll of these act as a concentric set of circles, like a forcefield, that guard your mind from distractions and shiny objects.\n\nThe more you play the game, the stronger this force becomes, and soon enough it becomes who you are, and you wouldn’t have it any other way.\n\n– Dan",
+      "author": {
+        "handle": "@thedankoe",
+        "name": "thedankoe"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-608b00250e20ae94ad9f1f59efba8f105f2e17fd6848e1b8620430f525a25eb2.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-b95b0b879ca2873c13e0be1733f3f4e20669d80217457f8a7a6a468b0011b71a.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-9103471d6c9fa1409be16a40bdccf55b0bcff3ac5d34b014978b8041a840e97e.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://letters.thedankoe.com/",
+          "text": "join here.",
+          "kind": "body"
+        },
+        {
+          "url": "https://letters.thedankoe.com/p/human-30-a-map-to-reach-the-top-1?lli=1",
+          "text": "Human 3.0 model",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/thedankoe/article/2010751592346030461/media/2010746308500631553",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        },
+        {
+          "url": "https://x.com/thedankoe/article/2010751592346030461/media/2010747174431428608",
+          "text": "\n\n\n\n\n\n\n\n\n\n",
+          "kind": "body"
+        }
+      ],
+      "stats": {},
+      "quoted": null,
+      "replies": [],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/thedankoe/status/2010751592346030461",
+        "observed_main_url": "https://x.com/thedankoe/status/2010751592346030461",
+        "author_handle": "thedankoe",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 0,
+          "max": 1
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2128014527833006509",
+      "sourceUrl": "https://x.com/koreabuldak/status/2128014527833006509",
+      "capturedAt": "2026-12-16T01:55:29.724000+00:00",
+      "createdAt": "2026-12-02T06:32:54.000Z",
+      "fullText": "클로드 자동화에 실제로 붙여 쓰는 무료 API 티어리스트 정리\n\n1. 네이버 검색 API가 S티어임. 지금은 한시 무료라 뉴스와 블로그 검색을 월 77만5000건까지 부를 수 있고, 매일 아침 브리핑이 이걸로 돌아감.\n\n2. 한국은행 ECOS도 S티어임. 인증키 하나로 금리, 환율 같은 경제통계를 무료로 내려받을 수 있어서 경제 숫자가 들어가는 브리핑은 다 여기서 가져옴.\n\n3. 통계청 KOSIS는 A티어임. 물가나 고용처럼 ECOS에 없는 국가통계를 채워 주는 용도로, 둘을 같이 붙여 두면 웬만한 숫자는 다 나옴.\n\n4. 공공데이터포털도 A티어임. 1만 개 넘는 API가 전부 무료고 개발용 신청은 대부분 바로 승인되며, 관세청 품목별 수출입 통계를 여기서 받고 있음.\n\n5. 법 쪽은 국가법령정보와 열린국회정보 API가 A티어임. 어제 MCP 글의 법령 데이터를 예약 작업에선 키로 직접 부르고, 새로 발의된 법안 목록도 매주 받음.\n\n6. 논문을 찾는다면 OpenAlex가 B티어임. 전 세계 논문 정보를 무료로 검색할 수 있어서 자료 조사 엔진에 같이 붙여 둠.\n\n7. DART 공시와 유튜브는 API를 따로 안 붙였음. 카카오 PlayMCP로 대화 중에 바로 꺼내 볼 수 있어서 굳이 키를 받을 필요가 없었음.\n\n물론 단점도 있음. 키를 글이나 공개 저장소에 그대로 올리면 남이 내 한도를 쓰게 되고, 네이버처럼 한시 무료인 곳은 나중에 유료로 바뀔 수 있음.\n\n처음이라면 네이버 검색 API 하나로 매일 아침 뉴스 브리핑부터 받아 보는 게 제일 쉬움\n\n클로드 MCP 뭐부터 붙일지 티어 총정리\n\n1. S티어는 Claude in Chrome임. 커넥터가 없는 사이트도 내 크롬에서 로그인된 채로 대신 눌러 줘서, 웬만한 일은 이걸로 끝남.\n\n2. S티어 하나 더는 Gmail과 구글 드라이브임. 클로드 공식 인기 커넥터 맨 앞의 둘인데, 메일 찾고 첨부 문서 읽고 답장",
+      "author": {
+        "handle": "@koreabuldak",
+        "name": "koreabuldak"
+      },
+      "media": [],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2128100799289192753",
+          "sourceUrl": "https://x.com/winar630/status/2128100799289192753",
+          "capturedAt": "2026-12-16T01:55:29.724000+00:00",
+          "createdAt": "2026-12-02T12:15:43.000Z",
+          "fullText": "아주 좋아요. 공공데이터포털 😍😍😍\n관세청, 해양수산부... 대시보드 만들고 싶은 거 자료는 거의 여기서 다 끌어올 수 있을 듯요.\n\n저도 소금 수입현황은 관세청 api로,\n김 생산현황은 해수부 api로... 굿",
+          "author": {
+            "handle": "@winar630",
+            "name": "winar630"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2128101037471130051",
+          "sourceUrl": "https://x.com/koreabuldak/status/2128101037471130051",
+          "capturedAt": "2026-12-16T01:55:29.724000+00:00",
+          "createdAt": "2026-12-02T12:16:40.000Z",
+          "fullText": "맞아요 ㅋㅋㅋ 왠만한거 다있어요 ㅋㅋㅌ",
+          "author": {
+            "handle": "@koreabuldak",
+            "name": "koreabuldak"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2128137425759486292",
+          "sourceUrl": "https://x.com/universehuman82/status/2128137425759486292",
+          "capturedAt": "2026-12-16T01:55:29.724000+00:00",
+          "createdAt": "2026-12-02T14:41:15.000Z",
+          "fullText": "👍👍👍 사용중인게 다 들어있는데요 ㅋㅋㅋ 이거 진짜 좋아요~~ 무료로 사용할 수 있을때 열심히 받아먹어야됨 ^^",
+          "author": {
+            "handle": "@universehuman82",
+            "name": "universehuman82"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/koreabuldak/status/2128014527833006509",
+        "observed_main_url": "https://x.com/koreabuldak/status/2128014527833006509",
+        "author_handle": "koreabuldak",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 3,
+          "max": 4
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2128165635276652706",
+      "sourceUrl": "https://x.com/tmmrwseoul/status/2128165635276652706",
+      "capturedAt": "2026-12-16T01:55:27.648000+00:00",
+      "createdAt": "2026-12-02T16:33:21.000Z",
+      "fullText": "가격을 보는 생각의 변화\n(하이라이트 넣기 위해)",
+      "author": {
+        "handle": "@tmmrwseoul",
+        "name": "tmmrwseoul"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-bc8ea5540925b0ec852556c7b2bfab6e421c93ceb40b53ea44bf91f563f7b640.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-755b27dd0c8c4d4fde735de76302205a2380b05853cd4d0c78a388545c1a7af2.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-bf391b2120225874a3e36ae2dd5321a00c7cd24d72e1574e76f5dca65a9b4c5f.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/tmmrwseoul/status/2128165635276652706",
+        "observed_main_url": "https://x.com/tmmrwseoul/status/2128165635276652706",
+        "author_handle": "tmmrwseoul",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 0,
+          "max": 1
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2080311336832319967",
+      "sourceUrl": "https://x.com/tmmrwseoul/status/2080311336832319967",
+      "capturedAt": "2026-12-16T01:55:29.300000+00:00",
+      "createdAt": "2026-07-23T15:17:27.000Z",
+      "fullText": "가격이 오랫동안 움직인 구간에 주요가격을 기준으로 대충 그리다보면...ㅎㅎ\n\n우리가 지지선이나 저항선을 긋는 것과 같습니다. \n어차피 그거 그을때도 생각해보면 선이 아니라 면인 것을 인지하고 면 안의 주요가격에 긋는거잖아요?\n\n유가차트에서 저 박스를 그리게 된 근거를 흰색 원으로 표시해봤습니다!",
+      "author": {
+        "handle": "@tmmrwseoul",
+        "name": "tmmrwseoul"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-7c9ec1f79c6eeae31b9d3e90ea898337aa3d1f2b4d4f61756c6059ebe64e6c85.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2080308790071828976",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/2080308790071828976",
+          "capturedAt": "2026-12-16T01:55:29.300000+00:00",
+          "createdAt": "2026-07-23T15:07:20.000Z",
+          "fullText": "유가 베팅에서 재미를 보지 못 할 것 같은 이유\n크립토에서는 재미를 볼 수 있는 이유\n소프트웨어에서 재미를 볼 수 있다고 생각한 이유\n시간이 좀 걸리겠지만 드론이 괜찮을 수 있는 이유\n\n그리고 만약 이 두 주도섹터를 놓쳤다면, \n지금 신규진입을 하는 것보다는 크립토와 소프트웨어, 드론을 보는 것이 낫다는 생각이야! \n\n에너지에, 특히 유가에 베팅하는 것은 별 재미 못 볼걸세.",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-7c8338aa3e89d0e93ea9e1f4134ab51caa64de555862ea07923b682cec935119.jpg",
+              "alt": "Image"
+            },
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-3491c04ec474ae175e55c2eae0f26c083d682d6ae11727a0e486ca4386233355.jpg",
+              "alt": "Image"
+            },
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-2492cfa9d019560fe9a8998fa72322c86bd0973f0d5c759165dab839900fa11f.jpg",
+              "alt": "Image"
+            },
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-78c40467ecb4cedaa6a307f5809a221f834050f40cc5bcf3dc8aac1123032968.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2080309285653991447",
+          "sourceUrl": "https://x.com/j00n500/status/2080309285653991447",
+          "capturedAt": "2026-12-16T01:55:29.300000+00:00",
+          "createdAt": "2026-07-23T15:09:18.000Z",
+          "fullText": "이안님에게 조회수를 달라!\n저항으로 작용하는 매물대 박스를 그리시는 방법 문의드립니다.",
+          "author": {
+            "handle": "@j00n500",
+            "name": "j00n500"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2080311482978607357",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/2080311482978607357",
+          "capturedAt": "2026-12-16T01:55:29.300000+00:00",
+          "createdAt": "2026-07-23T15:18:02.000Z",
+          "fullText": "유가의 경우 저 박스 상단 부근에서 타이트해진 후 박스를 넘기만 하더라도 전 지엽적 돌파로 간주할 것 같습니다.",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2080312110891122942",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/2080312110891122942",
+          "capturedAt": "2026-12-16T01:55:29.300000+00:00",
+          "createdAt": "2026-07-23T15:20:32.000Z",
+          "fullText": "예를 들어 \n$COIN (https://x.com/search?q=%24COIN&src=cashtag_click) \n 의 경우 흰색 원의 이유로 주황색 박스를 그려야하지만, 두번째 사진처럼 흰색 선을 하나 그어버리듯이...\n\n이거 하는거랑 같습니다 ㅎㅎ",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-d0dd79127c0e35edb8afcbcc76c47818fdf3f68bd735047f693cfc244a071df7.jpg",
+              "alt": "Image"
+            },
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-26be8405dcca6946d10a9f939813da66416db3dc34528eb9740a3914a0a9f09d.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [
+            {
+              "url": "https://x.com/search?q=%24COIN&src=cashtag_click",
+              "text": "$COIN",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/tmmrwseoul/status/2080311336832319967",
+        "observed_main_url": "https://x.com/tmmrwseoul/status/2080311336832319967",
+        "author_handle": "tmmrwseoul",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 4,
+          "max": 5
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "1986151102287650896",
+      "sourceUrl": "https://x.com/tmmrwseoul/status/1986151102287650896",
+      "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+      "createdAt": "2025-11-05T19:18:18.000Z",
+      "fullText": "잠이 안 와서 차트로 조금 더 풀어보는 크립토 매수이유.\n\nxrp- 월봉상 range low, 여기 깨지면 장기적으로도 상승 종료.\neth- 2895로 그어져있는 곳이 지난 몇달 전 긴 주봉급 베이스를 만든 자리의 고점. 저기 밑으로 가는 순간 htf상으로 추세 꺾인다고 판단.\nsol- 역시 비슷한 논리\n\n전에 언급했듯\ntotal 1,2,3 확인시 10/10 저점 못 깸/ 청산맵 확인 하고 무주공산이라는 생각 컸고..\n\n아무튼 그렇습니다. 도움 되셨으면 좋겠어요\n\n아 하나 더, \n200일선 (또는 아무 N일선) 밑으로 갔으니 도망가야해! 이런 생각은 안 하셨으면 좋겠습니다. Vice versa 역시.\n이평선은 매물대가 아닙니다. 이평선이 무엇이고, 왜 사용하는지를 잘 생각해보시고 논리를 적용해보시는게 나을듯 합니다. \n이평의 본질을 이해 못 한채 이평을 로직에 넣어서 사용하게 되면 속여먹기 딱 좋은 수준이 되어버립니다.\n\n이해하고 논리에 적용해야 올바른 매매관점이 생기겠죠? \n다시 강조하지만 이평은 매물대가 아닙니다. 제가 유일하게 믿는 가격 움직임은 지지/저항의 움직임 즉 매물대에서의 움직임입니다.",
+      "author": {
+        "handle": "@tmmrwseoul",
+        "name": "tmmrwseoul"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-2defd8cb348455337d8bf8132d075b903fa450339b7cc3e430b31137ba250b98.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-5742f787125b688e40ff56754e25b9500e655052fa49a5aea12f2499745a8144.jpg",
+          "alt": "Image"
+        },
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-884db98ad65ee02f3ebecafe3d5a9c2b6b61afe38c9fe22ee35605360eb4d37f.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "1986151613418099174",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/1986151613418099174",
+          "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+          "createdAt": "2025-11-05T19:20:20.000Z",
+          "fullText": "간단히 말하면 이평선의 본질은 제 생각엔 \"평균값\"입니다.\n \n이평선을 이해하셨다고 자부하시나요?\n이평선 지표 끄고도 이평선 그릴 수 있어야합니다. \n그리되면 가격이 이렇게 움직이면 이평이 이리 움직인다도 머릿속에 있을거고, ltf상 가격 움직임을 htf에서 자연스레 연계도 될 겁니다.",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "1986152031896412306",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/1986152031896412306",
+          "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+          "createdAt": "2025-11-05T19:21:59.000Z",
+          "fullText": "평균에서 이탈했으니 평균회귀 전략을 사용하는거지 \n반대가 아니잖아요? \n이평 이탈은 당연한겁니다.\n\n장기추세가 이어질 수 있는 매물대를 지켰냐? 지켰고, 파생 전부 청산 당했고. \n그러니 여기서 평균회귀 전략을 사용해야겠다는 생각이 드는겁니다.",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "1986152324725940607",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/1986152324725940607",
+          "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+          "createdAt": "2025-11-05T19:23:09.000Z",
+          "fullText": "이평선은 이해하고 사용한다면 정말 좋은 보조지표에요.\n모르고 사용하니 괴상한 로직이 발생하는거지.",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "1986239941794517270",
+          "sourceUrl": "https://x.com/StarAndCompass_/status/1986239941794517270",
+          "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+          "createdAt": "2025-11-06T01:11:19.000Z",
+          "fullText": "",
+          "author": {
+            "handle": "@StarAndCompass_",
+            "name": "StarAndCompass_"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-b414af80a3aa540015700e85c0a993ba259d720cd2416f1c3afcda988cfbe04b.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "1986240627525493026",
+          "sourceUrl": "https://x.com/tmmrwseoul/status/1986240627525493026",
+          "capturedAt": "2026-12-16T01:55:28.494000+00:00",
+          "createdAt": "2025-11-06T01:14:02.000Z",
+          "fullText": "😘",
+          "author": {
+            "handle": "@tmmrwseoul",
+            "name": "tmmrwseoul"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/tmmrwseoul/status/1986151102287650896",
+        "observed_main_url": "https://x.com/tmmrwseoul/status/1986151102287650896",
+        "author_handle": "tmmrwseoul",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 5,
+          "max": 6
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2127993915206738235",
+      "sourceUrl": "https://x.com/honeyoftoday/status/2127993915206738235",
+      "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+      "createdAt": "2026-12-02T05:11:00.000Z",
+      "fullText": "IBM이 PDF 번역기 툴을 무료로 풀었습니다.\n\nGranite Docling V2라는 모델임.\n\nPDF를 넣으면 제목, 표, 수식, 그림 위치까지 살려서 마크다운으로 바꿔줌.\n\n방금 해봤는데 표 셀이랑 순서까지 그대로 잘 나오네요.\n\n요즘 무료로 풀리는 꿀 툴 많아서 개꿀\n\n북마크 해뒀다가 필요할때 쓰기",
+      "author": {
+        "handle": "@honeyoftoday",
+        "name": "honeyoftoday"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-591775b866b0fe090136d46016a9700e280bebec5c11ad21fe79871b735ea124.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2127993915928121833",
+          "sourceUrl": "https://x.com/honeyoftoday/status/2127993915928121833",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "2026-12-02T05:11:00.000Z",
+          "fullText": "Granite Docling V2 Playground - a Hugging Face Space by ibm-granite (https://t.co/RT9FvxlIYh)  https://t.co/RT9FvxlIYh",
+          "author": {
+            "handle": "@honeyoftoday",
+            "name": "honeyoftoday"
+          },
+          "media": [],
+          "links": [
+            {
+              "url": "https://t.co/RT9FvxlIYh",
+              "text": "Granite Docling V2 Playground - a Hugging Face Space by ibm-granite",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2128086825831154107",
+          "sourceUrl": "https://x.com/Kuk__Kuk_/status/2128086825831154107",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "2026-12-02T11:20:11.000Z",
+          "fullText": "표까지 살려주는 PDF 번역이면 개꿀..\n바로 써봐야겠다",
+          "author": {
+            "handle": "@Kuk__Kuk_",
+            "name": "Kuk__Kuk_"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2128092032946331666",
+          "sourceUrl": "https://x.com/honeyoftoday/status/2128092032946331666",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "2026-12-02T11:40:53.000Z",
+          "fullText": "Pdf 불편했는데 점점 편해지죵",
+          "author": {
+            "handle": "@honeyoftoday",
+            "name": "honeyoftoday"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2121105860386529742",
+          "sourceUrl": "https://x.com/rofan_ai/status/2121105860386529742",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "",
+          "fullText": "🐯: 크아앙! 떡을 내놓아라, 인간!\nㅋ뭐 귀여우면 줄 것 같아? oO(무슨 떡을 좋아할까?)\n\n당신을 기다리는 아기 호랑이 형제 + 검은 호랑이\n🐯 https://t.co/cVpc7eUt9e?twclid=2b29o72fli4x43vtvkth0nist0 \n\n🐅무슨 떡 줄지 고민하러 가기\nLearn more (https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0)  https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0",
+          "author": {
+            "handle": "@rofan_ai",
+            "name": "rofan_ai"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-73f7bc9813a2ef57c5aae302a00fbd2afdd005c5ffaae1d2ebb286a82007ff28.jpg",
+              "alt": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "https://t.co/cVpc7eUt9e?twclid=2b29o72fli4x43vtvkth0nist0",
+              "text": "https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0",
+              "kind": "body"
+            },
+            {
+              "url": "https://bit.ly/4zjzyoC?twclid=2b29o72fli4x43vtvkth0nist0",
+              "text": "🐅무슨 떡 줄지 고민하러 가기\nLearn more",
+              "kind": "body"
+            }
+          ],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2128034114985214042",
+          "sourceUrl": "https://x.com/netxhack/status/2128034114985214042",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "2026-12-02T07:50:44.000Z",
+          "fullText": "오 받아놓으면 가끔 쓰겠는데요 감사합니다",
+          "author": {
+            "handle": "@netxhack",
+            "name": "netxhack"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2128034529441136962",
+          "sourceUrl": "https://x.com/honeyoftoday/status/2128034529441136962",
+          "capturedAt": "2026-12-16T01:55:28.110000+00:00",
+          "createdAt": "2026-12-02T07:52:23.000Z",
+          "fullText": "네네 도움 되셨다니 다행입니당!",
+          "author": {
+            "handle": "@honeyoftoday",
+            "name": "honeyoftoday"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/honeyoftoday/status/2127993915206738235",
+        "observed_main_url": "https://x.com/honeyoftoday/status/2127993915206738235",
+        "author_handle": "honeyoftoday",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 6,
+          "max": 7
+        },
+        "capture_type": "text"
+      }
+    },
+    {
+      "tweetId": "2132725005364740469",
+      "sourceUrl": "https://x.com/r2Jamong/status/2132725005364740469",
+      "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+      "createdAt": "",
+      "fullText": "궁극의 AI 오케스트레이션 아키텍쳐\n\n에이전트들이 끊임없이 쏟아져 나오고 있다.\n그리고 갈수록 에이전트들마다 특색이 뚜렷해지고 있다.\n(코드는 클로드, 그림은 제미나이, 한국향 서비스는 피클, X는 그록봇 등등..)\n\n하나의 챗으로 필요에 맞는 에이전트에게 알아서 일을 분담시킬 수는 없을까? \n에이전트들이 모두 같은 메모리를 공유하게 할 수는 없을까?\n\n내가 사용하고있는 궁극의 AI 오케스트레이션 아키텍쳐를 공유한다.",
+      "author": {
+        "handle": "@r2Jamong",
+        "name": "r2Jamong"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-9eba1faaeeddd6d481cd4b64ceba123653d0a6393d3bc23693c43900f2433c5c.jpg",
+          "alt": "Image"
+        }
+      ],
+      "links": [],
+      "stats": {},
+      "quoted": null,
+      "replies": [
+        {
+          "tweetId": "2132725008879559030",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725008879559030",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "1/ 사용자 대화 레이어\n사용자는 텔레그램, 슬랙, 디스코드와 같은 메신저를 통해 프롬프트를 입력하고 알림을 받는다.\n\n만일 하루종일 PC앞에 앉아있는 사람이라면, 이 레이어는 건너 뛰고 2번 프론트엔드 레이어부터 시작해도 좋다.",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-f3508b644160ebbc6035d5f5889e8b4ecaf9f4aa37b7ed1a8fb90cbaee648b18.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132725011744231902",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725011744231902",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "2/ 프론트엔드 레이어\n대부분의 서비스, 에이전트들은 웹 기반이다, Aside와 같은 브라우저 기반 도구는 최고의 오케스트레이션 도구다.\n\n브라우저로 모든 에이전트들을 지휘하고, 노션, 슬랙, 인터넷, 유튜브 등등 브라우저로 가능한 모든 서비스들을 컨트롤한다.\n\n오늘 출시한 GPT Skydive등",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-243370c4325a1b6731b49b89e62952478e45698d77e2e718fe1bba201f32448a.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132725014474744099",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725014474744099",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "3/ 에이전트 레이어\n프론트엔드 레이어에서 분야별 담당 에이전트를 지정하고, 필요한 요청을 적절한 에이전트들에게 요청한다.\n\n에이전트들이 각각 요청을 처리하면 프론트엔드 레이어가 각 과정을 지휘하고 종합한다.",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-7aa5ca3b953fc30c51dba9e1c12320a80c2c76c438c63c915bf4c38300c30d74.png",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132725017632805034",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725017632805034",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "4/ 백엔드 레이어\n에이전트별로 개별 가상 컴퓨팅 환경을 제공하지만, 성능이 좋지 못하다. 고도화된 작업들은 로컬 PC의 세션을 호출해 진행한다.\n\n듀엣,dot과 같은 에이전트가 로컬 클로드 코드, 코덱스 세션을 호출해 작업을 지시하는 구조다.\n\nAside가 총 사령관이라면, 에이전트는 각 분야의",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-334f6948c231ebb9198c3905268235eeffc7b257122a501d58fb40138f41de94.png",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132725021093265905",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725021093265905",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "5/ 메모리 레이어\n가장 중요한 계층이다.\n\n여러 에이전트를 쓸수록 컨텍스트와 기억은 파편화된다. 모든 에이전트들이 공유하는 공유 메모리를 반드시 둬야 한다.\n\n게다가 세션마다 컨텍스트에 한계가 있는 LLM과는 다르게 모든 결과와 결정, 맥락들이 영구적으로 남기 때문에 \"세컨드 브레인\"으로서의",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-82b67e5936b5fd0252a0d4f08f769f809ce08f52a0480441e10fdff6345033ae.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132725024037786004",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132725024037786004",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "6/ 공유 스토리지, 코드 레이어\n하나의 작업에서 이미지 에셋을 Gemini로 만들고, 영상은 GPT로 만들고, 코드는 클로드로 짠다고 해보자.\n\n코드와 대용량 파일을 에이전트들이 공유할 수 있는 계층이 필요할 것이다.\n\n구글 드라이브가 모든 환경에서 호환성이 가장 좋으며, 깃헙은 대안이 딱히 없다.",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://baekgujuju.github.io/Archive/v2/media/full/embedded-9248f4e690504587852a67ad56fc9260d6dd3e8bbc377c0db3c3dd9b89bcc4e8.jpg",
+              "alt": "Image"
+            }
+          ],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132732537340670157",
+          "sourceUrl": "https://x.com/_RayJeong/status/2132732537340670157",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "어제 에이전트별 솔직 후기 보고 각자 잘하는 게 이렇게 갈리는구나 싶었는데, 오늘 구조도로 보니 결국 승부는 5번 메모리 레이어네요. 저도 도구 바꿀 때마다 맥락 다시 설명하는 게 제일 피곤했는데, 공유 메모리를 세컨드 브레인으로 두는 그림이 확 와닿습니다.",
+          "author": {
+            "handle": "@_RayJeong",
+            "name": "_RayJeong"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132746040554254778",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132746040554254778",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "맞아요 세컨드 브레인 붙이는 순간 광명이..",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132785257833509314",
+          "sourceUrl": "https://x.com/maxtheragdoll/status/2132785257833509314",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "저랑 사용하는 구조가 비슷해서 놀랐네요 ㅋㅋㅋ 저는 에이전트 레이어 용도랑 사용자 대화 레이어 용도를 다르게 했습니다 ㅎㅎ 로컬 머신이 라즈베리파이라서",
+          "author": {
+            "handle": "@maxtheragdoll",
+            "name": "maxtheragdoll"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132801212101939425",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132801212101939425",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "로컬 머신이 라즈베리파이 ㄷㄷㄷ",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132745697846084077",
+          "sourceUrl": "https://x.com/nowgeun/status/2132745697846084077",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "개인서버를 안띄우고도 혹시 가능한 구조인가요?",
+          "author": {
+            "handle": "@nowgeun",
+            "name": "nowgeun"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132745926733390079",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132745926733390079",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "네 백엔드 레이어는 필요 없다면 생략 가능합니다",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        },
+        {
+          "tweetId": "2132726125566845155",
+          "sourceUrl": "https://x.com/chamdom/status/2132726125566845155",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "로컬 llm빼고는 똑같군요.. 사람사는거 다 같구나",
+          "author": {
+            "handle": "@chamdom",
+            "name": "chamdom"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": false
+        },
+        {
+          "tweetId": "2132726438583562331",
+          "sourceUrl": "https://x.com/r2Jamong/status/2132726438583562331",
+          "capturedAt": "2026-12-16T01:55:28.668000+00:00",
+          "createdAt": "",
+          "fullText": "결국 많이 쓰다보면 같은 방향으로 생각이 ㅋㅋㅋ",
+          "author": {
+            "handle": "@r2Jamong",
+            "name": "r2Jamong"
+          },
+          "media": [],
+          "links": [],
+          "stats": {},
+          "isThread": true
+        }
+      ],
+      "quoteStatus": "none",
+      "captureType": "text",
+      "capture": {
+        "version": "1",
+        "validator_version": "mobile-1.0.13",
+        "requested_url": "https://x.com/r2Jamong/status/2132725005364740469",
+        "observed_main_url": "https://x.com/r2Jamong/status/2132725005364740469",
+        "author_handle": "r2Jamong",
+        "body_status": "text",
+        "quote_status": "none",
+        "replies_scope": {
+          "collected": 14,
+          "max": 15
+        },
+        "capture_type": "text"
+      }
     }
   ]
 }

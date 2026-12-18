@@ -1,19 +1,19 @@
 {
-  "version": "2026-11-27T16:29:41.926454+00:00",
-  "content_updated_at": "2026-11-27T16:29:41.926477+00:00",
+  "version": "2026-12-18T00:02:39.837362+00:00",
+  "content_updated_at": "2026-12-18T00:02:39.837387+00:00",
   "build": "v2",
-  "source_hash": "016c7d1575ca2129d78e4671326c85e6f4b970c8eef9bb85bda48bac88092806",
+  "source_hash": "975b02af370141389b6b2ab1a8671094da170ea57432d7b7703b53613a111e2c",
   "builder_version": "1.2.1",
   "chunks": {
     "posts-x": {
       "file": "data/posts-x.json",
-      "sha256": "f5044f789f4b13c3a933b473b869519f2da20257fa089f32ad64db930e307a9f",
-      "count": 474
+      "sha256": "de23727fa4acf42d31606c81b54a18acdd5424a2ac28bd89b18ce752af09271e",
+      "count": 488
     },
     "posts-web": {
       "file": "data/posts-web.json",
-      "sha256": "8d7bb25540598c0edd8be8b2798b1cd3a5c881d9d36dedec6cdf4a0f5baa5c32",
-      "count": 14
+      "sha256": "fd82e362aeb182b700c13effd36020da1ba866e00873d9cd1cc49ddca181542b",
+      "count": 15
     },
     "posts-ib": {
       "file": "data/posts-ib.json",
@@ -39,7 +39,7 @@
   },
   "article_media_map": {
     "file": "data/article-media-map.json",
-    "sha256": "afcc0f849d3266db654089dbbd6381edbf02617f00c230044609a02f64892826",
-    "count": 17
+    "sha256": "e146b6fa544f2060fcb740494555b34a040c3302a340770a4dffa87249d37c55",
+    "count": 20
   }
 }
