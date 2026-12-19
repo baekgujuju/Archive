@@ -21248,7 +21248,7 @@
     "content_hash": "77ebee677c8d34a7",
     "status": "failed",
     "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', \"다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
-    "failed_at": "2026-12-18T00:11:03.729377+00:00"
+    "failed_at": "2026-12-19T03:57:56.540591+00:00"
   },
   "2126672817156751858": {
     "paragraphs": [
@@ -21308,8 +21308,8 @@
     "translated": [],
     "content_hash": "b987fe780b8b77bb",
     "status": "failed",
-    "error": "외국어 원문과 동일한 결과: 번역 완료로 기록하지 않습니다.",
-    "failed_at": "2026-12-18T00:08:58.641407+00:00"
+    "error": "Command '['/home/hatch/workspace/.npm-global/bin/gemini', '-m', 'gemini-3.6-flash', '-p', '다음 외국어 문단들을 한국어로 번역해주세요.\\n각 문단 번호를 유지하고, 번역만 출력하세요.\\n요약하거나 문장을 생략하지 말고 각 문단의 첫 문장부터 마지막 문장까지 모두 번역하세요.\\nURL, ",
+    "failed_at": "2026-12-19T03:55:51.466178+00:00"
   },
   "reply:2132725005364740469:2132725017632805034": {
     "paragraphs": [
